@@ -2,6 +2,15 @@
 
 This page summarizes the working rules in [AGENTS.md](https://github.com/threshi-art/infinity-enterprises-site/blob/studio/AGENTS.md), the issue templates in [.github/ISSUE_TEMPLATE](https://github.com/threshi-art/infinity-enterprises-site/tree/studio/.github/ISSUE_TEMPLATE) and the [pull request template](https://github.com/threshi-art/infinity-enterprises-site/blob/studio/.github/PULL_REQUEST_TEMPLATE.md). If this page and those files ever disagree, the files win.
 
+## The flow
+
+1. The owner suggests a change, to the agents or to Codex.
+2. Someone writes it up as a GitHub issue using the issue template.
+3. The issue is assigned. The owner of the task comments to claim it.
+4. The work lands on `studio`, with a commit that references the issue, and CI passes.
+5. Codex reviews and approves the release pull request from `studio` to `main`. Nothing reaches `main` or the live site without that approval.
+6. The publishing copy syncs from `main` as needed.
+
 ## Branches
 
 - `studio` is the single shared working branch. Everyone works there, including Cursor, Codex, Forge and the other agents. Do not create a branch per agent as the normal workflow (from AGENTS.md).
