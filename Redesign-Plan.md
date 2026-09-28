@@ -11,8 +11,8 @@ A few things stay the same everywhere so nobody gets lost: the masthead, the men
 ## Status
 
 - 21 sub-issues are filed, [#30](https://github.com/threshi-art/infinity-enterprises-site/issues/30) to [#50](https://github.com/threshi-art/infinity-enterprises-site/issues/50). None is closed yet.
-- No redesign code has been written. Nothing from the redesign is live.
-- The next action is the owner's decision on the three-room mock review in [#35](https://github.com/threshi-art/infinity-enterprises-site/issues/35).
+- Foundation work is in progress: base styles fixes ([#8](https://github.com/threshi-art/infinity-enterprises-site/issues/8)), contrast remediation ([#11](https://github.com/threshi-art/infinity-enterprises-site/issues/11), [#18](https://github.com/threshi-art/infinity-enterprises-site/issues/18)), Ether Room updates ([#55](https://github.com/threshi-art/infinity-enterprises-site/issues/55), [#56](https://github.com/threshi-art/infinity-enterprises-site/issues/56)), and the fourteen department index ([#60](https://github.com/threshi-art/infinity-enterprises-site/issues/60)) have landed on `studio`. None of the room themes are live yet.
+- Issue [#60](https://github.com/threshi-art/infinity-enterprises-site/issues/60) introduced a revised publication blueprint that reconciles the section naming and navigation.
 - The design pack reached `studio` through [#28](https://github.com/threshi-art/infinity-enterprises-site/issues/28) and is carried by draft pull request [#27](https://github.com/threshi-art/infinity-enterprises-site/pull/27). The pack is reference material and does not by itself approve the redesign.
 
 ## Build order
