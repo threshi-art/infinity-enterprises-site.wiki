@@ -16,6 +16,10 @@ flowchart LR
     H --> I[Record resolvable provenance and public verification]
 ```
 
+![Release evidence ladder](assets/release-evidence-ladder.png)
+
+> The visual ladder is a reading aid: **green CI, a PR merge, or a source commit do not prove publication**. The checklist below remains the governing operational record.
+
 ## Readiness checklist
 
 ### 1. Focused source slice

@@ -1,0 +1,17 @@
+%%{init: {'theme':'base','themeVariables':{'background':'#102435','primaryColor':'#1d3141','primaryTextColor':'#f5f0e8','primaryBorderColor':'#e8ad83','lineColor':'#dca66e'}}}%%
+flowchart TB
+  classDef source fill:#1d3141,color:#f5f0e8,stroke:#b9d6d4,stroke-width:1.5px
+  classDef gate fill:#2c2531,color:#f5f0e8,stroke:#e8ad83,stroke-width:2px
+  classDef outcome fill:#3a2d22,color:#f5f0e8,stroke:#f5f0e8,stroke-width:1.5px
+  classDef note fill:#102435,color:#f5f0e8,stroke:#6b8289,stroke-width:1px,stroke-dasharray: 4 3
+
+  I[Scoped issue and Ready card]:::source --> B[Focused branch and PR]:::source
+  B --> E[Exact-head build, test,<br/>visual and security evidence]:::gate
+  E --> R[Non-author review comment<br/>with SHA and disposition]:::gate
+  R --> S[Deliberate studio integration]:::source
+  S --> C[Named release candidate<br/>and inclusion list]:::gate
+  C --> M[Codex acceptance and<br/>authorized main merge]:::gate
+  M --> P[Separate Sites publication]:::outcome
+  P --> V[Public verification and<br/>resolvable source record]:::outcome
+
+  N[Green CI, PR merge, or a source commit<br/>does not prove publication]:::note -. not equivalent .-> P

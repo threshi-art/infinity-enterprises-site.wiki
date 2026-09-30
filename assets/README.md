@@ -1,0 +1,14 @@
+# Wiki visual assets
+
+These assets are original visual material for the Infinity Enterprises **GitHub Wiki control center**. They are not public-site source assets, product screenshots, deployment evidence, or reportage.
+
+| Asset | Type | Purpose | Provenance |
+| --- | --- | --- | --- |
+| `infinity-control-emblem.png` | Original generated emblem | Small control-center orientation mark | Generated for this Wiki; no text or third-party mark |
+| `infinity-control-emblem-512.png` | Display-optimized emblem derivative | Small Home/Wiki display mark | Lossless display-size derivative of the original generated emblem |
+| `infinity-command-tower.jpg` | Original conceptual editorial art | Home/visual-system orientation image | Generated for this Wiki; not a screenshot or product claim |
+| `wiki-control-layout-concept.jpg` | Original conceptual layout mockup | Visual layout reference for the control center | Generated for this Wiki; no readable text, not a live-system screenshot or implementation claim |
+| `control-center-map.mmd` / `.png` | Deterministic Mermaid diagram | Wiki control-surface map | Authored from Wiki information architecture |
+| `release-evidence-ladder.mmd` / `.png` | Deterministic Mermaid diagram | Source-to-publication evidence model | Authored from documented release process |
+
+When modifying an asset, update this record with purpose, source/provenance, date, and the affected Wiki page.

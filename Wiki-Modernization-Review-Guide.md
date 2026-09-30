@@ -6,7 +6,7 @@
 
 The work changes **GitHub Wiki pages only**. It does not change application source, Worker behavior, Actions configuration, deployment settings, stored user data, or ChatGPT Sites publication state.
 
-The package modernizes all predecessor Wiki pages, adds program-control pages, and preserves stable predecessor links. Historical material remains recoverable through ordinary Wiki Git history; historic claims are reclassified rather than silently presented as current.
+The package modernizes all predecessor Wiki pages, adds program-control and visual-system pages, and preserves stable predecessor links. Historical material remains recoverable through ordinary Wiki Git history; historic claims are reclassified rather than silently presented as current.
 
 ## Recommended review path
 
@@ -15,6 +15,7 @@ The package modernizes all predecessor Wiki pages, adds program-control pages, a
 3. Review release, evidence, and operational safeguards in [Quality and Evidence](Quality-and-Evidence), [Release and Production Readiness](Release-and-Production-Readiness), [Automation and Operations Register](Automation-and-Operations-Register), and [Risk Register](Risk-Register).
 4. Confirm every open work item is routed in [Detailed Action Plan](Detailed-Action-Plan) and the work lanes are snapshot-bounded in [Workstream Ownership](Workstream-Ownership).
 5. Compare predecessor coverage with [Wiki Audit and Migration Map](Wiki-Audit-and-Migration-Map).
+6. Review original artwork, layout concept, and deterministic diagrams in [Visual System and Layouts](Visual-System-and-Layouts); all visuals are labelled conceptual/orientation material, not production evidence.
 
 ## Independent factual review passes
 
@@ -24,18 +25,19 @@ Three read-only, bounded review passes examined the complete draft:
 | --- | --- |
 | Release, automation, and source controls | CI now correctly records `npm test`; manual branch-control state is explicit; PR handoff-label defects are blocking; existing user-data source paths are release-gated; Watchtower review-evidence rules are fail-closed. |
 | Information architecture and governance | Ten sections are correctly presented as a project-instruction target rather than unsupported owner attribution; decision records distinguish standing instruction, operating constraints, and formal decisions; release authority is singular and clear. |
-| Navigation, completeness, and privacy | All 30 Wiki pages resolve internally; predecessor pages are mapped; local-operation detail is removed; volatile ownership is timestamp-bounded; 74 issues and 6 PRs are fully mapped at the stated snapshot. |
+| Navigation, completeness, privacy, and visual orientation | All 31 control pages resolve internally; predecessor pages are mapped; local-operation detail is removed; volatile ownership is timestamp-bounded; original visuals are labelled; 74 issues and 6 PRs are fully mapped at the stated snapshot. |
 
 ## Validation record
 
 | Check | Result |
 | --- | --- |
-| Markdown files | 30 pages |
+| Main Wiki control pages | 31 pages, plus an asset provenance record |
 | Internal Wiki links | 0 unresolved targets |
 | Open issues routed at snapshot | 74 of 74 |
 | Open pull requests routed at snapshot | 6 of 6 |
 | Markdown hygiene / diff check | Passed |
 | Credentials, local paths, hosting IDs, and restricted machine detail scan | No findings |
+| Visual layer | Original emblem, hero art, layout concept, and two deterministic diagrams; all labelled as non-operational orientation material |
 | Future Watchtower | Clearly proposed only; no trigger or automation was enabled |
 
 ## How to provide a bounded review

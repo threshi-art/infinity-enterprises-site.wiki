@@ -1,0 +1,46 @@
+# Visual System and Layouts
+
+> **Purpose:** give the engineering Wiki an Infinity visual identity while preserving its role as an evidence-first control surface. These original assets and diagrams belong to the Wiki only; they do not change the public site or assert a product release.
+
+![Infinity command tower](assets/infinity-command-tower.jpg)
+
+## Control-tower layout concept
+
+![Conceptual Wiki control-center layout mockup](assets/wiki-control-layout-concept.jpg)
+
+> **Concept only:** this is an original visual layout reference for how the control center can feel—navigation rail, evidence timeline, editorial cards, and restrained hierarchy. It is not a screenshot of a live system, not a planned application build, and not operational evidence.
+
+## Visual language
+
+| Element | Direction | Use in the Wiki |
+| --- | --- | --- |
+| **Emblem** | Infinity loop fused with a compass/star | Small orientation mark on the Home and Control Tower pages |
+| **Palette** | Ink navy, oxidized copper, warm ivory, muted sage | Diagram color, evidence hierarchy, and restrained editorial contrast |
+| **Editorial texture** | Paper/architectural depth; no generic SaaS dashboard look | Hero/orientation visual only—not a representation of live software |
+| **Diagrams** | Deterministic Mermaid maps with explicit labels | Control surfaces, process flows, handoffs, and release evidence |
+
+## Emblem
+
+![Infinity control emblem](assets/infinity-control-emblem-512.png)
+
+The emblem is an original **control-and-continuity mark**, not a public-site wordmark. It should remain small, uncaptioned, and paired with accurate text rather than used as evidence of publication state.
+
+## Command-center layout
+
+![Wiki control-center map](assets/control-center-map.png)
+
+The layout separates four concerns: **authority**, **work orchestration**, **quality evidence**, and **release/publication learning**. The linked pages remain the source for details; the diagram is an orientation map.
+
+## Release evidence ladder
+
+![Release evidence ladder](assets/release-evidence-ladder.png)
+
+The ladder makes the most important distinction visible: source work, checks, review, `studio` integration, `main` release, ChatGPT Sites publication, and public verification are distinct states. A green workflow or GitHub merge is not rendered as a publication outcome.
+
+## Layout conventions
+
+- Use a full-width orientation image only at the top of a small number of entry pages.
+- Keep core records table-first and accessible; images support navigation rather than replace information.
+- Use diagrams where relationships must be exact; do not use decorative art to imply technical facts.
+- Preserve a high-contrast text alternative immediately before or after a visual when it contains a process claim.
+- Use only original, licensed, or source-attributed material. Generated art is labelled original conceptual art and never presented as reportage or a screenshot of a real system.

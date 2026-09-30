@@ -1,0 +1,54 @@
+%%{init: {'theme':'base','themeVariables':{'background':'#102435','primaryColor':'#1d3141','primaryTextColor':'#f5f0e8','primaryBorderColor':'#e8ad83','lineColor':'#dca66e','clusterBkg':'#132a3a','clusterBorder':'#55717a','tertiaryColor':'#24394b'}}}%%
+flowchart TB
+  classDef hub fill:#102435,color:#f5f0e8,stroke:#e8ad83,stroke-width:2px
+  classDef direction fill:#24394b,color:#f5f0e8,stroke:#dca66e,stroke-width:1.5px
+  classDef work fill:#1d3141,color:#f5f0e8,stroke:#b9d6d4,stroke-width:1.5px
+  classDef proof fill:#2c2531,color:#f5f0e8,stroke:#e8ad83,stroke-width:1.5px
+  classDef outcome fill:#3a2d22,color:#f5f0e8,stroke:#f5f0e8,stroke-width:1.5px
+
+  H[Infinity Engineering Wiki<br/>Control Center]:::hub
+
+  subgraph Direction[Authority and direction]
+    D[Decision Register]:::direction
+    R[Team Roles and RACI]:::direction
+    A[Ten-section target<br/>current source gap]:::direction
+  end
+
+  subgraph Work[Work orchestration]
+    S[Status Dashboard]:::work
+    C[Control Tower]:::work
+    P[Detailed Action Plan]:::work
+    O[Workstream Ownership]:::work
+  end
+
+  subgraph Evidence[Evidence and quality]
+    Q[Quality and Evidence]:::proof
+    T[Regression and QA]:::proof
+    K[Risk Register]:::proof
+    M[Automation Register]:::proof
+  end
+
+  subgraph Release[Release and learning]
+    X[Release Readiness]:::outcome
+    Y[Publication provenance]:::outcome
+    Z[Historical evidence<br/>and change records]:::outcome
+  end
+
+  H --> Direction
+  H --> Work
+  H --> Evidence
+  H --> Release
+  D --> P
+  R --> C
+  A --> P
+  S --> C
+  O --> P
+  C --> P
+  P --> Q
+  P --> T
+  P --> K
+  M --> Q
+  Q --> X
+  T --> X
+  K --> X
+  X --> Y --> Z

@@ -28,6 +28,7 @@
 - [Historical Evidence and Releases](Historical-Evidence-and-Releases)
 - [Wiki Audit and Migration Map](Wiki-Audit-and-Migration-Map)
 - [Wiki Modernization Review Guide](Wiki-Modernization-Review-Guide)
+- [Visual System and Layouts](Visual-System-and-Layouts)
 - [Wiki and Dashboard Maintenance](Wiki-and-Dashboard-Maintenance)
 - [Future Watchtower](Future-Watchtower)
 - [Parking Lot](Parking-Lot)

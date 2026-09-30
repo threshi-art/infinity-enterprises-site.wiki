@@ -4,6 +4,12 @@
 
 The public publication is [Infinity Enterprises](https://infinity-enterprises.infinity-ent-8507.chatgpt.site/). The site is a Cloudflare-compatible Worker built for ChatGPT Sites. Its source lives in the [Infinity site repository](https://github.com/threshi-art/infinity-enterprises-site); a GitHub merge is **not** a live Sites publication.
 
+<p align="center"><img src="assets/infinity-control-emblem-512.png" alt="Infinity control emblem" width="150"></p>
+
+![Original conceptual Infinity command tower art](assets/infinity-command-tower.jpg)
+
+> Original conceptual Wiki artwork: an orientation device, not a public-site screenshot, operating dashboard, or publication claim. See [Visual System and Layouts](Visual-System-and-Layouts).
+
 ## Start here
 
 | Page | Use it for |

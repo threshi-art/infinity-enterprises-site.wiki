@@ -4,6 +4,10 @@
 
 The Control Tower is a human-maintained operating view. Linked issues and pull requests remain authoritative for scope and exact acceptance criteria; the [Status Dashboard](Status-Dashboard) is the timestamped source for live GitHub counts and heads.
 
+![Control-center layout map](assets/control-center-map.png)
+
+> **Layout reading:** authority and direction establish boundaries; work orchestration routes the queue; evidence and quality gates work; release and learning preserve the result. The map is an orientation diagram, not live system telemetry. See [Visual System and Layouts](Visual-System-and-Layouts).
+
 ## Delivery lanes
 
 | Lane | Primary work | Accountable authority | Current gate |
