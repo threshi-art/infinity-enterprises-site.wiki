@@ -4,7 +4,7 @@
 
 # Wiki Visual Page System
 
-> **Adopted system:** every substantive Infinity Engineering Wiki page uses the same control-record frame, field label, heading order, evidence-first body, and shared footer. The system is based on the owner-approved control-center layout concept and the command-tower/emblem direction.
+> **Adopted system:** every substantive Infinity Engineering Wiki page—including the asset-provenance index—uses the same control-record frame, field label, heading order, evidence-first body, and shared footer. The system is based on the owner-approved control-center layout concept and the command-tower/emblem direction.
 
 ## What the system accomplishes
 
@@ -18,7 +18,7 @@ GitHub Wiki controls its own global page chrome, typography, responsive behavior
 
 This system therefore standardizes everything GitHub Wiki **does** permit:
 
-1. a shared full-width editorial header image;
+1. a shared full-width editorial header image on every substantive page and asset index;
 2. a concise field label placed before the page title;
 3. a page-specific H1 and evidence-first lead;
 4. structured panels through headings, tables, blockquotes, and deterministic diagrams;
@@ -61,7 +61,7 @@ This is deliberate—not a fake dashboard. The visual layer establishes **identi
 
 ## Visual rules
 
-- **One shared header on every substantive page.** It is the common visual horizon.
+- **One shared header on every substantive page and the asset index.** It is the common visual horizon.
 - **No embedded text in generated art.** Titles, statuses, and claims remain accessible native Wiki text.
 - **No false dashboards.** Concept art, layout studies, and diagrams must be labelled by evidence level.
 - **Use the infinity/compass mark sparingly.** It belongs in the header and navigation identity—not as decoration on every paragraph.

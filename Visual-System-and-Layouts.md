@@ -27,7 +27,7 @@
 
 ![Infinity control record frame](assets/wiki-control-record-header.jpg)
 
-Every substantive Wiki page now begins with this shared editorial horizon, a concise page-field label, its H1, and its page-specific evidence lead. The frame is the closest GitHub Wiki can come to a shared layout shell without unsupported custom CSS or JavaScript. See [Wiki Visual Page System](Wiki-Visual-Page-System) for the exact content template, accessibility rules, and maintenance standard.
+Every substantive Wiki page and the asset-provenance index now begin with this shared editorial horizon, a concise page-field label, an H1, and a page-specific evidence lead. The frame is the closest GitHub Wiki can come to a shared layout shell without unsupported custom CSS or JavaScript. See [Wiki Visual Page System](Wiki-Visual-Page-System) for the exact content template, accessibility rules, and maintenance standard.
 
 ## Emblem
 

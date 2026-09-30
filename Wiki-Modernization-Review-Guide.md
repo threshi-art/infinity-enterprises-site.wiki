@@ -35,7 +35,7 @@ Three read-only, bounded review passes examined the complete draft:
 
 | Check | Result |
 | --- | --- |
-| Markdown inventory | 33 root control/navigation files, plus one asset-provenance record |
+| Markdown inventory | 31 framed substantive pages, one framed asset-provenance page, and two shared navigation/footer partials |
 | Internal Wiki links | 0 unresolved targets |
 | Open issues routed at snapshot | 74 of 74 |
 | Open pull requests routed at snapshot | 6 of 6 |
