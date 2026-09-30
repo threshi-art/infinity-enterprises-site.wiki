@@ -28,6 +28,7 @@ The public publication is [Infinity Enterprises](https://infinity-enterprises.in
 | Page | Use it for |
 | --- | --- |
 | [Design System](Design-System) | Project-instruction IA target, current-source alignment gap, visual guardrails, and historical SOVRANO boundary |
+| [Brand Positioning and Marketing](Brand-Positioning-and-Marketing) | Approved Wiki visual rationale, editorial positioning, marketing territories, and public-adoption guardrails |
 | [Quality and Evidence](Quality-and-Evidence) | Current CI, test, accessibility, visual-review, security/data, and evidence rules |
 | [Regression and QA Plan](Regression-and-QA-Plan) | Risk-based checks to activate for an integrated release candidate |
 | [Automation and Operations Register](Automation-and-Operations-Register) | What verified workflows/helpers do and their safe operating boundaries |

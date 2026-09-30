@@ -1,0 +1,39 @@
+%%{init: {'theme':'base','themeVariables':{'background':'#102435','primaryColor':'#1d3141','primaryTextColor':'#f5f0e8','primaryBorderColor':'#e8ad83','lineColor':'#dca66e','clusterBkg':'#132a3a','clusterBorder':'#55717a'}}}%%
+flowchart TB
+  classDef core fill:#3a2d22,color:#f5f0e8,stroke:#e8ad83,stroke-width:2px
+  classDef story fill:#1d3141,color:#f5f0e8,stroke:#b9d6d4,stroke-width:1.5px
+  classDef practice fill:#24394b,color:#f5f0e8,stroke:#dca66e,stroke-width:1.5px
+  classDef proof fill:#2c2531,color:#f5f0e8,stroke:#e8ad83,stroke-width:1.5px
+
+  I[Infinity Enterprises<br/>Connect · Orient · Explore]:::core
+
+  subgraph Promise[Editorial promise]
+    C[Connection<br/>Find the thread]:::story
+    O[Orientation<br/>Choose what matters]:::story
+    X[Exploration<br/>Enter the next room]:::story
+  end
+
+  subgraph Expression[Visual and verbal expression]
+    E[Infinity / compass<br/>continuity + judgment]:::practice
+    L[Nocturnal landscape<br/>focus + longer view]:::practice
+    V[Warm reading field<br/>clarity + craft]:::practice
+  end
+
+  subgraph Evidence[Reader trust]
+    S[Source and provenance]:::proof
+    A[Accessible, calm interface]:::proof
+    H[Honest status and uncertainty]:::proof
+  end
+
+  I --> C
+  I --> O
+  I --> X
+  C --> E
+  O --> L
+  X --> V
+  E --> S
+  L --> A
+  V --> H
+  S --> I
+  A --> I
+  H --> I

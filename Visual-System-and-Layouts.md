@@ -25,6 +25,8 @@
 
 The emblem is an original **control-and-continuity mark**, not a public-site wordmark. It should remain small, uncaptioned, and paired with accurate text rather than used as evidence of publication state.
 
+The approved interpretation, positioning, message territories, and public-adoption boundary are in [Brand Positioning and Marketing](Brand-Positioning-and-Marketing).
+
 ## Command-center layout
 
 ![Wiki control-center map](assets/control-center-map.png)

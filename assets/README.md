@@ -10,5 +10,6 @@ These assets are original visual material for the Infinity Enterprises **GitHub 
 | `wiki-control-layout-concept.jpg` | Original conceptual layout mockup | Visual layout reference for the control center | Generated for this Wiki; no readable text, not a live-system screenshot or implementation claim |
 | `control-center-map.mmd` / `.png` | Deterministic Mermaid diagram | Wiki control-surface map | Authored from Wiki information architecture |
 | `release-evidence-ladder.mmd` / `.png` | Deterministic Mermaid diagram | Source-to-publication evidence model | Authored from documented release process |
+| `brand-story-system.mmd` / `.png` | Deterministic Mermaid diagram | Brand promise, expression, and reader-trust relationship map | Authored from the approved Wiki brand narrative |
 
 When modifying an asset, update this record with purpose, source/provenance, date, and the affected Wiki page.
