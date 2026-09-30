@@ -8,6 +8,12 @@
 - [Control Tower](Control-Tower)
 - [Detailed Action Plan](Detailed-Action-Plan)
 
+**Editorial identity**
+
+- [Editorial Charter](Editorial-Charter)
+- [Brand Positioning and Marketing](Brand-Positioning-and-Marketing)
+- [Visual System and Layouts](Visual-System-and-Layouts)
+
 **Governance and delivery**
 
 - [Team Roles](Team-Roles)
@@ -20,7 +26,6 @@
 **Engineering controls**
 
 - [Design System](Design-System)
-- [Brand Positioning and Marketing](Brand-Positioning-and-Marketing)
 - [Quality and Evidence](Quality-and-Evidence)
 - [Regression and QA Plan](Regression-and-QA-Plan)
 - [Automation and Operations Register](Automation-and-Operations-Register)
@@ -33,7 +38,6 @@
 - [Wiki Audit and Migration Map](Wiki-Audit-and-Migration-Map)
 - [Wiki Modernization Review Guide](Wiki-Modernization-Review-Guide)
 - [Wiki Visual Page System](Wiki-Visual-Page-System)
-- [Visual System and Layouts](Visual-System-and-Layouts)
 - [Wiki and Dashboard Maintenance](Wiki-and-Dashboard-Maintenance)
 - [Future Watchtower](Future-Watchtower)
 - [Parking Lot](Parking-Lot)

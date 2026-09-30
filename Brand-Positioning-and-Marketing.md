@@ -14,6 +14,8 @@
 
 The brand should feel like a place of **orientation rather than noise**: a magazine with atmosphere, but also a point of view; ambitious in scope, but disciplined about evidence; culturally fluent, but never empty of structure.
 
+The [Editorial Charter](Editorial-Charter) provides the owner-directed editorial mission behind this positioning: the sensory invitation, serious work standard, ten-desk purpose, and integrity commitments that make the visual language accountable.
+
 | Brand tension | The Infinity answer |
 | --- | --- |
 | The world is broad and fragmented | Find the connective pattern without pretending every question has one answer |

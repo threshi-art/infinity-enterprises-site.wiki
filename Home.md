@@ -21,10 +21,11 @@ The public publication is [Infinity Enterprises](https://infinity-enterprises.in
 | [Detailed Action Plan](Detailed-Action-Plan) | Every open issue and PR in the stated snapshot mapped to a next action and exit condition |
 | [Release and Production Readiness](Release-and-Production-Readiness) | The path from focused `studio` work to `main` and then a separately verified Sites publication |
 
-## Engineering and design controls
+## Editorial identity, engineering, and design controls
 
 | Page | Use it for |
 | --- | --- |
+| [Editorial Charter](Editorial-Charter) | Owner-directed mission, ten-desk purpose, sensory/editorial standards, future direction, and integrity commitments |
 | [Design System](Design-System) | Project-instruction IA target, current-source alignment gap, visual guardrails, and historical SOVRANO boundary |
 | [Brand Positioning and Marketing](Brand-Positioning-and-Marketing) | Approved Wiki visual rationale, editorial positioning, marketing territories, and public-adoption guardrails |
 | [Quality and Evidence](Quality-and-Evidence) | Current CI, test, accessibility, visual-review, security/data, and evidence rules |
