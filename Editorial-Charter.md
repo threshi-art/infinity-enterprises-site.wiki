@@ -107,6 +107,23 @@ The visual direction documented here—rich desks and cards, high-desire editori
 | **Warmth with a trail of evidence** | The sensory layer earns attention; citations, sourcing, authorship, timestamps, and corrections earn trust |
 | **No dead air** | Every image, ambient layer, card, or interaction should clarify mood, navigation, evidence, or discovery. If it does none of those, it does not belong |
 
+### Visual grammar: glamour, geometry, and lived motion
+
+The expanded reference board establishes an important creative current: **fashion, music, street life, and machines are part of the same visual language.** A road can be a runway; an intersection can become an abstract composition; a car can carry memory, aspiration, or an entire era; a portrait can hold as much editorial force as a chart or a map.
+
+| Image grammar | What it gives the reader | Best editorial homes | Guardrail |
+| --- | --- | --- | --- |
+| **Ground-level grandeur** | Ordinary streets become cinematic through texture, perspective, weather, and light | Culture, Daily Desk, Food, city-led Music stories | Do not aestheticize poverty, conflict, or a real location without context and permission |
+| **Graphic geometry** | Overhead crossings, shadows, routes, and maps make systems immediately visible | Daily Desk, Reading Room, Tech Lounge, MOTOR | A visually compelling map or pattern is not evidence of a real-world condition; label conceptual work |
+| **Machine as character** | Vehicles can hold engineering, memory, taste, status, repair, and movement in one image | MOTOR, Tech Lounge, Culture | Differentiate original photography, press material, archival imagery, generated concept art, and actual hands-on review |
+| **Sculptural fashion portraiture** | Cloth, silhouette, skin, gesture, and color bring presence, identity, and aspiration into the editorial world | Culture, Music, profile-led Daily Desk pieces | Use original/licensed work; never imply a model, designer, show, or garment relationship that does not exist |
+| **Music × fashion worldbuilding** | A listening experience can become visual culture: stage light, album art, costume, dance, scene, and subculture | Music and the Listening Room; Culture crossovers | Rights, attribution, artist context, and opt-in playback remain non-negotiable |
+| **Saturated editorial color** | Cobalt, coral, citron, blush, black, silver, and warm skin tones create desire and memory alongside the house navy/copper/ivory base | All desks, with different intensity by subject | Color cannot bury text, status labels, or accessibility cues; critical text remains native and high contrast |
+
+The resulting house should feel **cosmopolitan but not detached; luxurious in its attention, not in its exclusions; glamorous enough to invite desire and grounded enough to keep it honest.** Fashion is a strong Culture-and-Music current, not an unapproved eleventh public desk.
+
+> **Reference-use boundary:** the supplied visual board contains third-party and visibly watermarked examples. It informs art direction only. Infinity does not publish, crop, remove marks from, reproduce, or present those images as its own work. Final editorial visuals must be original, licensed, public-domain where applicable, or clearly labelled generated conceptual art.
+
 ## The future we are building toward—honestly
 
 Infinity may grow into a magazine that commissions photographers and writers, takes readers into places, produces original visual accompaniments to music, runs a companion video channel, and builds member-facing research, creative, games, finance, and pet-management tools. Those are **directions**, not current claims.
