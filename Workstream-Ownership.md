@@ -1,3 +1,7 @@
+![Infinity control record frame](assets/wiki-control-record-header.jpg)
+
+> **WORK ROUTING** · Infinity control record · [Wiki Visual Page System](Wiki-Visual-Page-System)
+
 # Workstream Ownership
 
 > **Routing snapshot — 2026-09-29 21:50 PT.** This table is an orientation aid derived from the same manual reconciliation window as the [Status Dashboard](Status-Dashboard) and [Detailed Action Plan](Detailed-Action-Plan). It is not a live assignment system and does not replace an issue’s newest handoff or labels.

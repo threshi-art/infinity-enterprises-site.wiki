@@ -1,4 +1,7 @@
-**Infinity Enterprises Engineering Wiki**
+<p align="center"><img src="assets/infinity-control-emblem-512.png" alt="Infinity control emblem" width="56"></p>
+
+**Infinity Enterprises Engineering Wiki**<br>
+*Control Record · Evidence, context, and a longer view*
 
 - [Home](Home)
 - [Status Dashboard](Status-Dashboard)
@@ -29,6 +32,7 @@
 - [Historical Evidence and Releases](Historical-Evidence-and-Releases)
 - [Wiki Audit and Migration Map](Wiki-Audit-and-Migration-Map)
 - [Wiki Modernization Review Guide](Wiki-Modernization-Review-Guide)
+- [Wiki Visual Page System](Wiki-Visual-Page-System)
 - [Visual System and Layouts](Visual-System-and-Layouts)
 - [Wiki and Dashboard Maintenance](Wiki-and-Dashboard-Maintenance)
 - [Future Watchtower](Future-Watchtower)

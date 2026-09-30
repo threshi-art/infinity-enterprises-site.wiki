@@ -1,14 +1,12 @@
+![Infinity control record frame](assets/wiki-control-record-header.jpg)
+
+> **ENTRY POINT** · Infinity control record · [Wiki Visual Page System](Wiki-Visual-Page-System)
+
 # Infinity Enterprises Engineering Wiki
 
 > **Purpose:** the operating record for the Infinity Enterprises source mirror: current work routing, delivery evidence, release readiness, risks, decisions, and durable project history.
 
 The public publication is [Infinity Enterprises](https://infinity-enterprises.infinity-ent-8507.chatgpt.site/). The site is a Cloudflare-compatible Worker built for ChatGPT Sites. Its source lives in the [Infinity site repository](https://github.com/threshi-art/infinity-enterprises-site); a GitHub merge is **not** a live Sites publication.
-
-<p align="center"><img src="assets/infinity-control-emblem-512.png" alt="Infinity control emblem" width="150"></p>
-
-![Original conceptual Infinity command tower art](assets/infinity-command-tower.jpg)
-
-> Original conceptual Wiki artwork: an orientation device, not a public-site screenshot, operating dashboard, or publication claim. See [Visual System and Layouts](Visual-System-and-Layouts).
 
 ## Start here
 
@@ -42,6 +40,7 @@ The public publication is [Infinity Enterprises](https://infinity-enterprises.in
 | [Change Log and Records](Change-Log-and-Records) | Problem report → change request → change notice traceability convention |
 | [Historical Evidence and Releases](Historical-Evidence-and-Releases) | Historical snapshots, completed release evidence, and superseded plans |
 | [Wiki Audit and Migration Map](Wiki-Audit-and-Migration-Map) | Classification of every predecessor page and where its durable content moved |
+| [Wiki Visual Page System](Wiki-Visual-Page-System) | Shared editorial page frame, field taxonomy, accessibility, and maintenance rules |
 | [Wiki and Dashboard Maintenance](Wiki-and-Dashboard-Maintenance) | Manual refresh ownership, freshness labels, and navigation checks |
 | [Future Watchtower](Future-Watchtower) | Proposed, not yet enabled, safe reconciliation automation |
 | [Parking Lot](Parking-Lot) | Optional ideas not yet ready for a GitHub issue |

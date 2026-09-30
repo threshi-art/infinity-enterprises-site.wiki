@@ -1,3 +1,7 @@
+![Infinity control record frame](assets/wiki-control-record-header.jpg)
+
+> **COMMAND CENTER** · Infinity control record · [Wiki Visual Page System](Wiki-Visual-Page-System)
+
 # Control Tower
 
 > **Control purpose:** make the next safe action visible without collapsing implementation, review, release, and publication into one state.

@@ -1,3 +1,7 @@
+![Infinity control record frame](assets/wiki-control-record-header.jpg)
+
+> **RISK RADAR** · Infinity control record · [Wiki Visual Page System](Wiki-Visual-Page-System)
+
 # Risk Register
 
 > Ratings are decision aids, not claims of verified incident severity. Reassess against current issue/PR evidence during every release candidate review.

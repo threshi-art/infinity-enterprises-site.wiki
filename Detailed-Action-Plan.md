@@ -1,3 +1,7 @@
+![Infinity control record frame](assets/wiki-control-record-header.jpg)
+
+> **WORK BOARD** · Infinity control record · [Wiki Visual Page System](Wiki-Visual-Page-System)
+
 # Detailed Action Plan
 
 > **Manual reconciliation snapshot — 2026-09-29 21:50 PT.** Every one of the 74 open GitHub issues and 6 open pull requests known in that snapshot is mapped below. The linked item and its newest handoff are authoritative; this document does not grant implementation authority.

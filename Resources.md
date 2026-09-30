@@ -1,3 +1,7 @@
+![Infinity control record frame](assets/wiki-control-record-header.jpg)
+
+> **SOURCE SHELF** · Infinity control record · [Wiki Visual Page System](Wiki-Visual-Page-System)
+
 # Resources
 
 ## Primary project sources

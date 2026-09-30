@@ -1,3 +1,7 @@
+![Infinity control record frame](assets/wiki-control-record-header.jpg)
+
+> **RELEASE GATE** · Infinity control record · [Wiki Visual Page System](Wiki-Visual-Page-System)
+
 # Release and Production Readiness
 
 > **Non-negotiable distinction:** source integration, `main` release, and ChatGPT Sites publication are separate events with separate evidence.

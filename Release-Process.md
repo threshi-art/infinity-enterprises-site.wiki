@@ -1,3 +1,7 @@
+![Infinity control record frame](assets/wiki-control-record-header.jpg)
+
+> **STABLE LINK** · Infinity control record · [Wiki Visual Page System](Wiki-Visual-Page-System)
+
 # Release Process
 
 > This predecessor page is retained for stable links. Use [Release and Production Readiness](Release-and-Production-Readiness) for the current gate checklist and [Status Dashboard](Status-Dashboard) for the current reconciliation snapshot.

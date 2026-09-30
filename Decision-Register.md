@@ -1,3 +1,7 @@
+![Infinity control record frame](assets/wiki-control-record-header.jpg)
+
+> **DECISION INDEX** · Infinity control record · [Wiki Visual Page System](Wiki-Visual-Page-System)
+
 # Decision Register
 
 > **Decision discipline:** a decision is a dated owner/authority record with a clear effect. A proposal, mock, comment, agent recommendation, project instruction, or operating constraint is not silently promoted to an owner decision.

@@ -1,3 +1,7 @@
+![Infinity control record frame](assets/wiki-control-record-header.jpg)
+
+> **EVIDENCE LAB** · Infinity control record · [Wiki Visual Page System](Wiki-Visual-Page-System)
+
 # Quality and Evidence
 
 > **Rule:** evidence describes what was observed at a stated revision. It never expands authority, turns a report into acceptance, or converts a source merge into a live publication.

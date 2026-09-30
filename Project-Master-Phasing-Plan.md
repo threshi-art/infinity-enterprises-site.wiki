@@ -1,3 +1,7 @@
+![Infinity control record frame](assets/wiki-control-record-header.jpg)
+
+> **PROGRAM PLAN** · Infinity control record · [Wiki Visual Page System](Wiki-Visual-Page-System)
+
 # Project Master Phasing Plan
 
 > This plan is a **gate model**, not a date promise and not a percentage-complete claim. Current inventory belongs to the [Status Dashboard](Status-Dashboard); completed and superseded evidence belongs in [Historical Evidence and Releases](Historical-Evidence-and-Releases).

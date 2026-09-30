@@ -1,3 +1,7 @@
+![Infinity control record frame](assets/wiki-control-record-header.jpg)
+
+> **HISTORICAL REFERENCE** · Infinity control record · [Wiki Visual Page System](Wiki-Visual-Page-System)
+
 # Redesign Plan — Historical Reference
 
 > **Status: historical/reference-only.** The original SOVRANO v1 redesign tracker and room-plan framing are retained in Git history and repository design materials. They are not current public-navigation authority.

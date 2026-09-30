@@ -8,6 +8,7 @@ These assets are original visual material for the Infinity Enterprises **GitHub 
 | `infinity-control-emblem-512.png` | Display-optimized emblem derivative | Small Home/Wiki display mark | Lossless display-size derivative of the original generated emblem |
 | `infinity-command-tower.jpg` | Original conceptual editorial art | Home/visual-system orientation image | Generated for this Wiki; not a screenshot or product claim |
 | `wiki-control-layout-concept.jpg` | Original conceptual layout mockup | Visual layout reference for the control center | Generated for this Wiki; no readable text, not a live-system screenshot or implementation claim |
+| `wiki-control-record-header.jpg` | Original shared editorial frame | Common header on every substantive Wiki page | Generated for this Wiki; no embedded text or live-system claim |
 | `control-center-map.mmd` / `.png` | Deterministic Mermaid diagram | Wiki control-surface map | Authored from Wiki information architecture |
 | `release-evidence-ladder.mmd` / `.png` | Deterministic Mermaid diagram | Source-to-publication evidence model | Authored from documented release process |
 | `brand-story-system.mmd` / `.png` | Deterministic Mermaid diagram | Brand promise, expression, and reader-trust relationship map | Authored from the approved Wiki brand narrative |

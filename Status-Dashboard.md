@@ -1,3 +1,7 @@
+![Infinity control record frame](assets/wiki-control-record-header.jpg)
+
+> **RECONCILIATION BOARD** · Infinity control record · [Wiki Visual Page System](Wiki-Visual-Page-System)
+
 # Status Dashboard
 
 > **Manual reconciliation snapshot — 2026-09-29 21:50 PT.** This page is not a live monitor. Recheck linked GitHub records before acting on review, merge, closure, or publication.

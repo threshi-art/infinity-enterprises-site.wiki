@@ -1,3 +1,7 @@
+![Infinity control record frame](assets/wiki-control-record-header.jpg)
+
+> **ROLE MAP** · Infinity control record · [Wiki Visual Page System](Wiki-Visual-Page-System)
+
 # Team Roles, Responsibility, Accountability, and Authority
 
 > **Purpose:** separate who does the work from who may approve, merge, publish, or decide. GitHub’s shared account identity is not a reliable record of individual AI attribution; issue/PR text and review evidence carry that record.

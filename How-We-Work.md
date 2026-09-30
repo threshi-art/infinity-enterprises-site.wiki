@@ -1,3 +1,7 @@
+![Infinity control record frame](assets/wiki-control-record-header.jpg)
+
+> **OPERATING MODEL** · Infinity control record · [Wiki Visual Page System](Wiki-Visual-Page-System)
+
 # How We Work
 
 This page is the compact operating agreement. Repository files, the linked issue/PR record, and the current [Status Dashboard](Status-Dashboard) remain authoritative over any historical Wiki wording.

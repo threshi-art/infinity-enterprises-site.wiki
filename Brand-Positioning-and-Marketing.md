@@ -1,3 +1,7 @@
+![Infinity control record frame](assets/wiki-control-record-header.jpg)
+
+> **BRAND FIELD** · Infinity control record · [Wiki Visual Page System](Wiki-Visual-Page-System)
+
 # Infinity Enterprises — Brand Positioning and Marketing Narrative
 
 > **Owner direction recorded 2026-09-29:** Chris approved the selected **command-tower visual** and **infinity/compass emblem** for the Infinity Engineering Wiki. This record explains the brand logic behind that selection. It authorizes the Wiki visual layer only; adoption on the public publication still requires a scoped source issue, implementation contract, and review evidence.

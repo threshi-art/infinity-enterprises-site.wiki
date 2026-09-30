@@ -1,3 +1,7 @@
+![Infinity control record frame](assets/wiki-control-record-header.jpg)
+
+> **FUTURE LAB** · Infinity control record · [Wiki Visual Page System](Wiki-Visual-Page-System)
+
 # Future Watchtower
 
 > **Status: proposed, not enabled.** This page specifies a safe direction for future reconciliation automation. It does not create a schedule, workflow, webhook, background job, or permission.

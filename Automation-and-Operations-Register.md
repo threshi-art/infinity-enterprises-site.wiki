@@ -1,3 +1,7 @@
+![Infinity control record frame](assets/wiki-control-record-header.jpg)
+
+> **OPERATIONS FIELD** · Infinity control record · [Wiki Visual Page System](Wiki-Visual-Page-System)
+
 # Automation and Operations Register
 
 > This register describes only automation verified in current repository source. It does not authorize a new background process, external integration, or live-data claim.

@@ -1,3 +1,7 @@
+![Infinity control record frame](assets/wiki-control-record-header.jpg)
+
+> **CHANGE LEDGER** · Infinity control record · [Wiki Visual Page System](Wiki-Visual-Page-System)
+
 # Change Log and Records
 
 > **Purpose:** provide a common, evidence-first change lifecycle across human and multi-agent contributors without replacing GitHub’s issue and pull-request records.

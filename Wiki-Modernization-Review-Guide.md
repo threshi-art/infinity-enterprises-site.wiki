@@ -1,3 +1,7 @@
+![Infinity control record frame](assets/wiki-control-record-header.jpg)
+
+> **REVIEW PACKET** · Infinity control record · [Wiki Visual Page System](Wiki-Visual-Page-System)
+
 # Wiki Modernization Review Guide
 
 > **Review baseline:** 2026-09-29 21:50 PT manual GitHub/repository reconciliation. This page is the review companion for the published Wiki modernization package; it does not replace repository or GitHub source-of-truth records.
@@ -15,7 +19,7 @@ The package modernizes all predecessor Wiki pages, adds program-control and visu
 3. Review release, evidence, and operational safeguards in [Quality and Evidence](Quality-and-Evidence), [Release and Production Readiness](Release-and-Production-Readiness), [Automation and Operations Register](Automation-and-Operations-Register), and [Risk Register](Risk-Register).
 4. Confirm every open work item is routed in [Detailed Action Plan](Detailed-Action-Plan) and the work lanes are snapshot-bounded in [Workstream Ownership](Workstream-Ownership).
 5. Compare predecessor coverage with [Wiki Audit and Migration Map](Wiki-Audit-and-Migration-Map).
-6. Review the owner-approved Wiki rationale, positioning, visual language, and marketing guardrails in [Brand Positioning and Marketing](Brand-Positioning-and-Marketing), then the original artwork, layout concept, and deterministic diagrams in [Visual System and Layouts](Visual-System-and-Layouts). All visuals are labelled conceptual/orientation material, not production evidence.
+6. Review the owner-approved Wiki rationale, positioning, visual language, and marketing guardrails in [Brand Positioning and Marketing](Brand-Positioning-and-Marketing), the shared content frame in [Wiki Visual Page System](Wiki-Visual-Page-System), and the original artwork/layout/diagrams in [Visual System and Layouts](Visual-System-and-Layouts). All visuals are labelled conceptual/orientation material, not production evidence.
 
 ## Independent factual review passes
 
@@ -25,19 +29,19 @@ Three read-only, bounded review passes examined the complete draft:
 | --- | --- |
 | Release, automation, and source controls | CI now correctly records `npm test`; manual branch-control state is explicit; PR handoff-label defects are blocking; existing user-data source paths are release-gated; Watchtower review-evidence rules are fail-closed. |
 | Information architecture and governance | Ten sections are correctly presented as a project-instruction target rather than unsupported owner attribution; decision records distinguish standing instruction, operating constraints, and formal decisions; release authority is singular and clear. |
-| Navigation, completeness, privacy, and visual orientation | All published control/navigation files resolve internally; predecessor pages are mapped; local-operation detail is removed; volatile ownership is timestamp-bounded; the owner-approved Wiki brand rationale and original visuals are labelled; 74 issues and 6 PRs are fully mapped at the stated snapshot. |
+| Navigation, completeness, privacy, and visual orientation | Every substantive Wiki page carries the shared control-record frame and field label; predecessor pages are mapped; local-operation detail is removed; volatile ownership is timestamp-bounded; the owner-approved Wiki brand rationale and original visuals are labelled; 74 issues and 6 PRs are fully mapped at the stated snapshot. |
 
 ## Validation record
 
 | Check | Result |
 | --- | --- |
-| Markdown inventory | 32 root control/navigation files, plus one asset-provenance record |
+| Markdown inventory | 33 root control/navigation files, plus one asset-provenance record |
 | Internal Wiki links | 0 unresolved targets |
 | Open issues routed at snapshot | 74 of 74 |
 | Open pull requests routed at snapshot | 6 of 6 |
 | Markdown hygiene / diff check | Passed |
 | Credentials, local paths, hosting IDs, and restricted machine detail scan | No findings |
-| Brand and visual layer | Owner-approved Wiki positioning rationale; original emblem, hero art, layout concept, and three deterministic diagrams; all labelled as non-operational orientation material |
+| Brand and visual layer | Owner-approved Wiki positioning rationale; original emblem, hero art, layout concept, shared page frame, and three deterministic diagrams; all labelled as non-operational orientation material |
 | Future Watchtower | Clearly proposed only; no trigger or automation was enabled |
 
 ## How to provide a bounded review

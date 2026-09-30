@@ -1,3 +1,7 @@
+![Infinity control record frame](assets/wiki-control-record-header.jpg)
+
+> **FUTURE IDEAS** · Infinity control record · [Wiki Visual Page System](Wiki-Visual-Page-System)
+
 # Parking Lot
 
 > Optional ideas that are **not** an approved issue, Ready contract, release commitment, or public promise. Do not implement from this page.

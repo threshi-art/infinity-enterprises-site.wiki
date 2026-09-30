@@ -1,3 +1,7 @@
+![Infinity control record frame](assets/wiki-control-record-header.jpg)
+
+> **STABLE LINK** · Infinity control record · [Wiki Visual Page System](Wiki-Visual-Page-System)
+
 # Open Decisions
 
 > This predecessor page is retained for stable links. The current structured record is [Decision Register](Decision-Register).

@@ -1,3 +1,7 @@
+![Infinity control record frame](assets/wiki-control-record-header.jpg)
+
+> **VISUAL FIELD** · Infinity control record · [Wiki Visual Page System](Wiki-Visual-Page-System)
+
 # Visual System and Layouts
 
 > **Purpose:** give the engineering Wiki an Infinity visual identity while preserving its role as an evidence-first control surface. These original assets and diagrams belong to the Wiki only; they do not change the public site or assert a product release.
@@ -18,6 +22,12 @@
 | **Palette** | Ink navy, oxidized copper, warm ivory, muted sage | Diagram color, evidence hierarchy, and restrained editorial contrast |
 | **Editorial texture** | Paper/architectural depth; no generic SaaS dashboard look | Hero/orientation visual only—not a representation of live software |
 | **Diagrams** | Deterministic Mermaid maps with explicit labels | Control surfaces, process flows, handoffs, and release evidence |
+
+## Wiki-wide control-record frame
+
+![Infinity control record frame](assets/wiki-control-record-header.jpg)
+
+Every substantive Wiki page now begins with this shared editorial horizon, a concise page-field label, its H1, and its page-specific evidence lead. The frame is the closest GitHub Wiki can come to a shared layout shell without unsupported custom CSS or JavaScript. See [Wiki Visual Page System](Wiki-Visual-Page-System) for the exact content template, accessibility rules, and maintenance standard.
 
 ## Emblem
 
@@ -41,7 +51,8 @@ The ladder makes the most important distinction visible: source work, checks, re
 
 ## Layout conventions
 
-- Use a full-width orientation image only at the top of a small number of entry pages.
+- Use the shared full-width control-record frame at the top of every substantive Wiki page.
+- Reserve additional full-width orientation art for a small number of entry/design pages where it clarifies the page’s purpose.
 - Keep core records table-first and accessible; images support navigation rather than replace information.
 - Use diagrams where relationships must be exact; do not use decorative art to imply technical facts.
 - Preserve a high-contrast text alternative immediately before or after a visual when it contains a process claim.

@@ -1,3 +1,7 @@
+![Infinity control record frame](assets/wiki-control-record-header.jpg)
+
+> **ARCHIVE** · Infinity control record · [Wiki Visual Page System](Wiki-Visual-Page-System)
+
 # Historical Evidence and Releases
 
 This page preserves the distinction between historical evidence and current state. Use the [Status Dashboard](Status-Dashboard) for current heads, counts, checks, and active waiting conditions.

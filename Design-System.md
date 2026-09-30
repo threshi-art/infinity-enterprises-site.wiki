@@ -1,3 +1,7 @@
+![Infinity control record frame](assets/wiki-control-record-header.jpg)
+
+> **DESIGN FIELD** · Infinity control record · [Wiki Visual Page System](Wiki-Visual-Page-System)
+
 # Design System and Information Architecture
 
 ## Authority boundary

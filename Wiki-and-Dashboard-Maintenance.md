@@ -1,3 +1,7 @@
+![Infinity control record frame](assets/wiki-control-record-header.jpg)
+
+> **MAINTENANCE FIELD** · Infinity control record · [Wiki Visual Page System](Wiki-Visual-Page-System)
+
 # Wiki and Dashboard Maintenance
 
 ## Scope and ownership

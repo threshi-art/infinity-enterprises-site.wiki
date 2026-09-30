@@ -1,3 +1,7 @@
+![Infinity control record frame](assets/wiki-control-record-header.jpg)
+
+> **MILESTONE MAP** · Infinity control record · [Wiki Visual Page System](Wiki-Visual-Page-System)
+
 # Integrated Milestone Schedule
 
 > Milestones are evidence gates, not calendar forecasts. “Done” means the recorded evidence exists at the current intended revision and the named authority has completed its role.

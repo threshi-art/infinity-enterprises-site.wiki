@@ -1,3 +1,7 @@
+![Infinity control record frame](assets/wiki-control-record-header.jpg)
+
+> **STABLE LINK** · Infinity control record · [Wiki Visual Page System](Wiki-Visual-Page-System)
+
 # Ownership
 
 > This predecessor page is retained as a stable Wiki link. Use [Workstream Ownership](Workstream-Ownership) for the current delivery-lane map and [Team Roles](Team-Roles) for responsibility, accountability, and authority.

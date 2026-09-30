@@ -1,3 +1,7 @@
+![Infinity control record frame](assets/wiki-control-record-header.jpg)
+
+> **QUALITY PLAN** · Infinity control record · [Wiki Visual Page System](Wiki-Visual-Page-System)
+
 # Regression and QA Plan
 
 > **Status: planned control.** Activate this full program only for a named, integrated release candidate. Focused checks that prove an active issue remain part of that issue.
