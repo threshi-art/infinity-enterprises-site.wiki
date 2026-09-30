@@ -24,12 +24,13 @@ This page is the compact operating agreement. Repository files, the linked issue
 - Preserve source pages, assets, and history unless the scoped issue says otherwise.
 - Do not take work merely because it is unassigned, labelled, or adjacent to an assigned issue.
 - Record a decision as a decision, a proposal as a proposal, and an observed result as evidence.
-- Use the ten-section public map in new public navigation work; older maps are historical reference only.
+- Use the authoritative [SAVRONO Publication Architecture](SAVRONO-Publication-Architecture) in new public-navigation planning. The former fixed ten-section map, fourteen-entry source model, and literal ten-world count are historical/reference material; no runtime/navigation work follows from this Wiki control record alone.
 
 ## Essential links
 
 - [Team Roles](Team-Roles)
 - [Workstream Ownership](Workstream-Ownership)
+- [SAVRONO Publication Architecture](SAVRONO-Publication-Architecture)
 - [Operating Rhythm](Operating-Rhythm)
 - [Detailed Action Plan](Detailed-Action-Plan)
 - [Quality and Evidence](Quality-and-Evidence)

@@ -4,71 +4,61 @@
 
 # Infinity Enterprises Engineering Wiki
 
-> **Purpose:** the operating record for the Infinity Enterprises source mirror: current work routing, delivery evidence, release readiness, risks, decisions, and durable project history.
+> **Purpose:** the operating record for the Infinity Enterprises source mirror: architecture, current work routing, delivery evidence, release readiness, risks, decisions, and durable project history.
 
-The public publication is [Infinity Enterprises](https://infinity-enterprises.infinity-ent-8507.chatgpt.site/). The site is a Cloudflare-compatible Worker built for ChatGPT Sites. Its source lives in the [Infinity site repository](https://github.com/threshi-art/infinity-enterprises-site); a GitHub merge is **not** a live Sites publication.
+**Infinity Enterprises** is the parent company and operating entity. **SAVRONO** is its flagship quarterly publication. The source mirror supports a Cloudflare-compatible Worker built for ChatGPT Sites; a GitHub change is **not** a live Sites publication.
 
 ## Start here
 
 | Page | Use it for |
 | --- | --- |
+| [SAVRONO Publication Architecture](SAVRONO-Publication-Architecture) | The authoritative parent/publication/desk/product model and its implementation boundary |
 | [Status Dashboard](Status-Dashboard) | Timestamped GitHub reconciliation: branches, PRs, issues, checks, and release blockers |
 | [Control Tower](Control-Tower) | Workstream-level priorities, gates, and delivery lanes |
-| [Operating Rhythm](Operating-Rhythm) | Owner-directed quarterly publication clock: three 30-day gates, four weekly sprints per gate, launch/sustain overlap, and decision-ready logging |
-| [Team Roles](Team-Roles) | Authority, responsibility, accountability, and contribution roles |
-| [Workstream Ownership](Workstream-Ownership) | Snapshot-bounded workstream routing and dependencies |
+| [Detailed Action Plan](Detailed-Action-Plan) | The full open backlog and pull-request ledger, with architecture/workstream/state routing |
+| [Operating Rhythm](Operating-Rhythm) | Quarterly publication clock: three 30-day gates, four weekly sprints per gate, launch/sustain overlap, and decision-ready logging |
+| [Release and Production Readiness](Release-and-Production-Readiness) | The path from focused `studio` work to `main` and a separately verified Sites publication |
+
+## Editorial identity and design controls
+
+| Page | Use it for |
+| --- | --- |
+| [Editorial Charter](Editorial-Charter) | SAVRONO’s editorial promise, content-mode disciplines, desk purpose, and integrity commitments |
+| [Federated Editorial Worlds](Federated-Editorial-Worlds) | The durable visual principle: distinct desk journeys with shared publisher standards—**not** a fixed desk count |
+| [Design System](Design-System) | Architecture-boundary, source-preservation, visual guardrails, and future implementation controls |
+| [Brand Positioning and Marketing](Brand-Positioning-and-Marketing) | Infinity Enterprises parent-brand rationale and SAVRONO publication positioning |
+| [Visual System and Layouts](Visual-System-and-Layouts) | Original Wiki visuals, diagrams, page-frame rules, and asset provenance |
+
+## Governance and delivery controls
+
+| Page | Use it for |
+| --- | --- |
+| [Decision Register](Decision-Register) | Dated owner decisions, standing safeguards, and unresolved choices |
+| [Workstream Ownership](Workstream-Ownership) | Snapshot-bounded workstream routing, dependencies, and release responsibility |
 | [Project Master Phasing Plan](Project-Master-Phasing-Plan) | Gate-based program sequencing; no invented percentage complete |
-| [Integrated Milestone Schedule](Integrated-Milestone-Schedule) | Release, quality, publication, and evidence milestones |
-| [Detailed Action Plan](Detailed-Action-Plan) | Every open issue and PR in the stated snapshot mapped to a next action and exit condition |
-| [Release and Production Readiness](Release-and-Production-Readiness) | The path from focused `studio` work to `main` and then a separately verified Sites publication |
+| [Integrated Milestone Schedule](Integrated-Milestone-Schedule) | Architecture, quality, source-release, publication, and evidence milestones |
+| [Quality and Evidence](Quality-and-Evidence) | CI, test, accessibility, visual-review, security/data, and evidence rules |
+| [Risk Register](Risk-Register) | Current delivery, architecture, security, privacy, performance, and release risks |
 
-## Editorial identity, engineering, and design controls
+## Authoritative SAVRONO architecture at a glance
 
-| Page | Use it for |
-| --- | --- |
-| [Editorial Charter](Editorial-Charter) | Owner-directed mission, ten-desk purpose, sensory/editorial standards, future direction, and integrity commitments |
-| [Ten Magazines, One Publisher](Federated-Editorial-Worlds) | Owner-approved federated-house principle: ten autonomous desk journeys, their working visual worlds, and honest outward-reference rules |
-| [Design System](Design-System) | Project-instruction IA target, current-source alignment gap, visual guardrails, and historical SOVRANO boundary |
-| [Brand Positioning and Marketing](Brand-Positioning-and-Marketing) | Approved Wiki visual rationale, editorial positioning, marketing territories, and public-adoption guardrails |
-| [Quality and Evidence](Quality-and-Evidence) | Current CI, test, accessibility, visual-review, security/data, and evidence rules |
-| [Regression and QA Plan](Regression-and-QA-Plan) | Risk-based checks to activate for an integrated release candidate |
-| [Automation and Operations Register](Automation-and-Operations-Register) | What verified workflows/helpers do and their safe operating boundaries |
-| [Risk Register](Risk-Register) | Current delivery, security, privacy, performance, and release risks |
-| [Decision Register](Decision-Register) | Standing project instructions, operating constraints pending ratification, and unresolved decisions |
+The named editorial structure is:
 
-## Governance and continuity
+- **Cover Story** — first-class quarterly centerpiece, not a Daily Desk article.
+- **The Daily Desk** — News, OSINT, Reading Room, and The Practice.
+- **Lifestyle** *(working label)* — Culture, Food, Travel, Fashion / Design, and non-instructional, non-promotional botanical/cannabis visual culture.
+- **MOTOR** — machines and motion broadly, including cars, motorcycles, boats, trains, aircraft, and industrial/unusual/playful machines.
+- **Music**, **Academic Journal**, **Tech Lounge**, **In Development**, and **About SAVRONO**.
 
-| Page | Use it for |
-| --- | --- |
-| [Change Log and Records](Change-Log-and-Records) | Problem report → change request → change notice traceability convention |
-| [Historical Evidence and Releases](Historical-Evidence-and-Releases) | Historical snapshots, completed release evidence, and superseded plans |
-| [Wiki Audit and Migration Map](Wiki-Audit-and-Migration-Map) | Classification of every predecessor page and where its durable content moved |
-| [Wiki Visual Page System](Wiki-Visual-Page-System) | Shared editorial page frame, field taxonomy, accessibility, and maintenance rules |
-| [Wiki and Dashboard Maintenance](Wiki-and-Dashboard-Maintenance) | Manual refresh ownership, freshness labels, and navigation checks |
-| [Future Watchtower](Future-Watchtower) | Proposed, not yet enabled, safe reconciliation automation |
-| [Parking Lot](Parking-Lot) | Optional ideas not yet ready for a GitHub issue |
-| [Resources](Resources) | Repository documentation, issue/PR templates, and external standards |
+The former fixed ten-section public map and literal “ten autonomous editorial worlds” requirement are **superseded**. The federated visual principle remains: desks can be distinct worlds, while the publisher keeps evidence, attribution, rights, accessibility, corrections, disclosure, and reader agency consistent.
 
-## Project-instruction public information architecture target
+**SAVRONO Annual, SAVRONO App, Infinity Media, Infinity Labs, and Infinity Foundation** are companion businesses/products under Infinity Enterprises—not SAVRONO desks. The final name for **Lifestyle** remains an open owner decision.
 
-The current project instruction defines the **target** public magazine map as ten sections:
+See [SAVRONO Publication Architecture](SAVRONO-Publication-Architecture) for the authoritative detail and [#107](https://github.com/threshi-art/infinity-enterprises-site/issues/107#issuecomment-5921665048) for the owner decision record.
 
-1. The Daily Desk
-2. Culture
-3. MOTOR
-4. Food
-5. The Practice
-6. Music
-7. The Academic Journal
-8. Tech Lounge
-9. In Development
-10. About
+## Current source alignment boundary
 
-`Agentic@Enigmas` is the Daily Desk opinion room. The Ether Room, FORM, MOTOR gallery, original essays, project ledger, learning paths, and foundation concepts remain in the source as content, projects, or subsections—not additional top-level public departments.
-
-### Current source alignment gap
-
-At the 2026-09-29 21:50 PT source review, `src/departments.mjs` still supplies fourteen navigation entries and `build.mjs` renders them into the main navigation and home index. The ten-section map is therefore a **project-instruction target**, not a statement that the current source or published site is already aligned. A navigation release claim remains blocked until an approved migration supplies route/menu and accessibility evidence.
+At the 2026-09-30 reconciliation, `src/departments.mjs` still provides a historical fourteen-entry navigation data set to the current Worker source. That is a **current-source fact**, not the new SAVRONO architecture and not evidence that an architecture-aligned migration is complete. No route/menu/runtime change is authorized by this Wiki reconciliation.
 
 ## Evidence boundary
 
@@ -78,4 +68,4 @@ At the 2026-09-29 21:50 PT source review, `src/departments.mjs` still supplies f
 - No credentials, visitor data, restricted local-operation detail, private communications, or unpublished material belong in this Wiki.
 - Dynamic facts are labeled with a timestamp and snapshot source. Historical pages do not compete with the current [Status Dashboard](Status-Dashboard).
 
-_Last structural refresh: 2026-09-29 PT. Current operational facts are in the timestamped Status Dashboard._
+_Last architecture reconciliation: 2026-09-30 PT. Current operational facts are in the timestamped Status Dashboard._

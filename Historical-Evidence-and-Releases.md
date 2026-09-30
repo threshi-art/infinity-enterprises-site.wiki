@@ -23,6 +23,8 @@ This page preserves the distinction between historical evidence and current stat
 | Sites version 28 record | `site-source.json` names version 28 and `c520fc…` | At the current reconciliation, that SHA does not resolve in GitHub; this is a traceability gap, not valid provenance |
 | SOVRANO design material | Design studies, naming, visual exploration, room concepts | Reference-only unless a newer authority-recorded issue/decision adopts a specific piece |
 
+> **Architecture succession note — 2026-09-30:** Prior SOVRANO/nine/ten/fourteen-map and literal-ten-world material remains historical evidence. The current architecture successor is [SAVRONO Publication Architecture](SAVRONO-Publication-Architecture); this annotation changes no historical artifact, route, source file, or release fact.
+
 ## Archiving procedure
 
 When a release/change is complete:

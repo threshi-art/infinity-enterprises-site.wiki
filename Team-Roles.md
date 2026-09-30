@@ -40,7 +40,7 @@
 3. An issue comment records the actor name, status, files, exact head when applicable, and next dependency; labels alone are not a handoff.
 4. A new commit requires review/check evidence at that new head. Do not reuse an older approval without recheck.
 5. Documentation can report a proposal, decision, or evidence state; it cannot silently turn a proposal into acceptance.
-6. The ten-section map is a standing project instruction target. Older maps must be labelled historical/reference and current source alignment must be stated honestly.
+6. The dated [SAVRONO Publication Architecture](SAVRONO-Publication-Architecture) governs current planning: Infinity Enterprises is parent; SAVRONO is the flagship quarterly publication; federation is a visual principle, not a numeric/autonomy rule. Older maps must be labelled historical/reference and current source alignment stated honestly.
 
 ## Escalation path
 

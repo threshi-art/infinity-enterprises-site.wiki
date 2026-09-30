@@ -2,9 +2,9 @@
 
 > **FEDERATED EDITORIAL HOUSE** · Infinity control record · [Wiki Visual Page System](Wiki-Visual-Page-System)
 
-# Ten magazines, one publisher
+# Federated Editorial Worlds
 
-> **Owner direction captured 2026-09-29:** Infinity is not one magazine with ten content categories. It is a publisher of **ten autonomous editorial worlds**. A reader may live in The Daily Desk and never enter Culture; another may enter MOTOR or Music first and never seek the news. That is not a funnel failure. It is the point.
+> **Architecture note — 2026-09-30:** The predecessor “ten magazines, one publisher” wording is historical. The durable principle is **federated visual autonomy**: every SAVRONO desk may be its own journey, while Infinity Enterprises supplies the publisher standards and accountability layer. See [SAVRONO Publication Architecture](SAVRONO-Publication-Architecture).
 
 ![Original conceptual charter image: a listening room with a turntable, open notebook, reflected automotive form, and a world map in soft light](assets/infinity-editorial-charter-hero.jpg)
 
@@ -12,73 +12,62 @@
 
 ## The operating idea
 
-Infinity provides the **publisher’s passport**, not a compulsory uniform. The passport lets a reader know who is accountable and how to find the next door. What happens after that door opens should be unmistakably specific to the desk.
+Infinity Enterprises provides the **publisher’s passport**, not a compulsory uniform. SAVRONO provides the editorial house. Each desk provides a distinct experience.
 
-| The publisher holds in common | Each desk controls for itself |
+| The publisher holds in common | Each SAVRONO desk may control for itself |
 | --- | --- |
-| Infinity name and mark; ten-section map; clear entry and exit routes | Visual temperature, palette emphasis, image grammar, pacing, and layout rhythm |
-| Evidence, source, authorship, correction, disclosure, rights, and accessibility standards | Editorial point of view, curation logic, preferred formats, cultural references, and the question it wants to pursue |
-| Reader agency: sound off by default, reduced motion, clear controls, usable keyboard/focus behavior | How a reader moves through the room: briefing, gallery, listening session, field notebook, workshop, archive, or table |
-| Honest labels for original, licensed, archival, generated-conceptual, quoted, and external work | The objects, places, people, sounds, systems, and forms that make the desk memorable |
+| Accountability, evidence, source/visual provenance, authorship, correction, disclosure, rights, accessibility, and reader agency | Visual temperature, palette emphasis, image grammar, pacing, layout rhythm, curation logic, and preferred media |
+| Clear orientation, accessible controls, sound-off default, reduced-motion treatment, keyboard/focus behavior | How a reader moves through a desk: briefing, gallery, listening session, field notebook, workshop, archive, research trail, or table |
+| Honest labels for original, licensed, archival, generated-conceptual, quoted, review, opinion, and external work | The objects, places, people, sounds, systems, and forms that make the desk memorable |
 
-> **Design test:** remove the Infinity masthead and the proof/credit layer. A reader should still be able to tell which desk they entered from the composition, image treatment, and editorial rhythm. Add the masthead back, and it should feel like a respected publisher’s imprint—not a template that flattens the room.
+> **Design test:** remove the masthead and proof/credit layer. The reader should still recognize the desk by composition, image treatment, and editorial rhythm. Restore the masthead, and it should feel like accountable publication—not a template that flattens the room.
 
-## Ten desk bibles
+## The SAVRONO desk bibles
 
-The following are **creative directions**, not new public labels, routes, products, or claims of existing features. They turn the authoritative ten-section map into ten separately legible journeys.
+The following are creative directions, not new public routes, products, or claims of existing features. They support the architecture without turning it into a rigid count or a generic universal template.
 
-| Public desk | Working visual world | Reader journey | Image and material language | Natural external-reference habit |
-| --- | --- | --- | --- | --- |
-| **The Daily Desk** | **The Wire Room / Nocturne** | Arrive alert; orient quickly; follow a verified thread deeper | Night windows, maps, paper, city grids, restrained alerts, precise light | Primary reporting, public records, think tanks, official sources, long-form analysis |
-| **Culture** | **The Atelier / After Hours** | Arrive through a face, place, ritual, or work; stay for the meaning beneath it | Sculptural fashion, color, streets, interiors, portraits, performance, handmade texture | Museums, magazines, critics, artists, local archives, interviews, original work |
-| **MOTOR** | **The Paddock / Long Road** | Enter through desire and engineering; leave with memory, repair, design, or social context | Metal, road glare, dashboards, workshop detail, motion blur, archives, beloved daily machines | Manufacturer material, specialist magazines, design archives, owner lore, engineering sources |
-| **Food** | **The Table / Tavola** | Slow down; notice craft, origin, labor, flavor, and company | Steam, knife marks, linen, market color, hands, recipe notation, plate as landscape | Chefs, growers, cookbooks, food historians, local reporting, source recipes |
-| **The Practice** | **The Studio / The Form** | Observe a discipline; try a method; adapt it to a real life | Workbenches, notebooks, bodies in motion, tools, calm daylight, useful diagrams | Practitioners, professional bodies, research, field notes, openly stated personal methods |
-| **Music** | **The Listening House / Night Stage** | Choose a mood; enter a scene; follow sound toward history and people | Stage light, album-world color, instruments, clothing, dance, crowd and solitude | Artists, labels, venues, radio, music press, original publishers; playback remains opt-in |
-| **The Academic Journal** | **The Reading Room / Observatory** | Meet a difficult question; inspect the evidence; take a reading path | Marginalia, paper, data detail, architecture, lenses, calm contrast, annotated diagrams | Original papers, journals, universities, libraries, public datasets, named experts |
-| **Tech Lounge** | **The Circuit / The Cabinet** | Handle the thing; understand its context; see consequences beyond a spec sheet | Screen glow, macro material, benches, cables, interfaces, game worlds, late-night rooms | Product documentation, builders, research labs, independent reviewers, original publishers |
-| **In Development** | **The Drafting Floor / Workshop** | See what exists, what is still a sketch, and what must be proven next | Pinned plans, sketches, prototypes, models, tests, materials, controlled incompleteness | Open documentation, prototypes, source repositories, roadmaps, design research |
-| **About** | **The Archive / The House** | Understand who is accountable, what the publication believes, and how it corrects itself | Compass, correspondence, shelves, records, institutional texture, quiet light | Standards bodies, policy/source records, public corrections, partner and contributor disclosures |
+| Architecture element | Working visual world | Reader journey | Evidence / placement boundary |
+| --- | --- | --- | --- |
+| **Cover Story** | **The Quarterly Object / Frontispiece** | Encounter one complete centerpiece; enter through an image, proposition, or scene; stay for the full editorial package | Not a Daily Desk story; custom assets/media require rights, provenance, accessibility, and issue-selection evidence |
+| **The Daily Desk** | **The Wire Room / Nocturne** | Arrive alert; orient quickly; follow News, OSINT, Reading Room, or Practice into a sourced thread | Distinguish verified reporting, open-source analysis, research digest, and opinion; no implied secret access |
+| **Lifestyle** *(working label)* | **The House of Living / After Hours** | Move through culture, food, travel, fashion/design, and visual material culture at a human pace | Treat botanical/cannabis visual culture as non-instructional and non-promotional; final public name remains open |
+| **MOTOR** | **The Paddock / Long Road** | Enter through desire and engineering; leave with memory, repair, design, movement, or social context | Cover machines broadly; distinguish original photography, press material, archival material, generated concept art, and actual hands-on work |
+| **Music** | **The Listening House / Night Stage** | Choose a mood; enter a scene; follow sound toward history and people | Playback stays opt-in; music, clips, artwork, and commissions require valid rights/source handling |
+| **Academic Journal** | **The Reading Room / Observatory** | Meet a difficult question; inspect evidence; take a reading path | Never imply peer review, expertise, or institutional affiliation without the actual basis |
+| **Tech Lounge** | **The Circuit / Cabinet** | Handle the thing; understand consequences beyond a spec sheet | Label demos, prototypes, sponsorships, generated illustrations, performance claims, and external access honestly |
+| **In Development** | **The Drafting Floor / Workshop** | See what exists, what is a sketch, and what must be proven next | Concepts, prototypes, and unavailable future lines must remain explicitly labelled |
+| **About SAVRONO** | **The Archive / House Record** | Understand purpose, standards, accountability, and correction practice | No invented staff, partners, funding, metrics, or publication claims |
 
 ## Art direction: no compromise by flattening
 
-A shared shell must be deliberately quiet enough to let each desk become its own beast. This means:
-
-1. **Do not apply one global wallpaper or one generic card system to every route.** A consistent component can carry accessibility and interaction behavior; it does not require identical visual treatment.
-2. **Give every desk a scene of arrival.** The scene can be visual, sonic-by-consent, spatial, or typographic—but it must set a desk-specific expectation before content begins.
-3. **Vary the rhythm, not the truth standard.** Some desks can be fast, sparse, bright, dark, dense, gallery-like, conversational, archival, or technical. All still identify sources, authors, claims, corrections, and visual provenance.
-4. **Let crossovers be invitations, not pressure.** Culture can point to Music; MOTOR can point to Tech; the Daily Desk can point to the Academic Journal. A reader is never forced through a single universal journey.
-5. **Make the desk’s preferred medium visible.** The Daily Desk may lead with a brief; Culture with an image; Music with a chosen listening context; The Practice with a method; the Academic Journal with a source trail; In Development with an evidence label.
+1. **No global wallpaper or generic card system as a substitute for a desk.** Shared components may carry accessibility and interaction behavior; they do not require identical visual treatment.
+2. **Give every desk a scene of arrival.** It can be visual, sonic-by-consent, spatial, or typographic—but it must set a desk-specific expectation before content begins.
+3. **Vary rhythm, not truth standards.** A desk may be fast, sparse, bright, dark, dense, gallery-like, conversational, archival, or technical. It still identifies claims, sources, authors, corrections, and visual provenance.
+4. **Let crossovers be invitations, not pressure.** A reader may stay in one desk. Links across desks exist because they are useful, not because a single user journey demands them.
+5. **Make the preferred medium visible.** A Daily Desk item may lead with a brief; Lifestyle with a scene; Music with chosen listening context; Academic Journal with a source trail; In Development with a state label.
 
 ## External reference and media protocol
 
-Infinity may freely point readers to other magazines, journalists, artists, institutions, publishers, archives, radio stations, venues, product makers, public records, research, and original media—when it does so honestly.
+SAVRONO may freely point readers to other magazines, journalists, artists, institutions, publishers, archives, radio stations, venues, product makers, public records, research, and original media—when it does so honestly.
 
 | Practice | Required behavior | Forbidden shortcut |
 | --- | --- | --- |
-| **Curate outward** | Name the original publisher/creator and give the reader a clear link or explicit route to the original work | Implying Infinity reported, made, owns, or experienced another party’s work |
-| **Frame the reference** | Explain why the reader should follow it: a source, disagreement, inspiration, further reading, listening, or viewing | Copying an article, image, video, paywalled text, or data set into Infinity without rights or a proper basis |
+| **Curate outward** | Name the original publisher/creator and give the reader a clear destination | Implying SAVRONO reported, made, owns, or experienced another party’s work |
+| **Frame the reference** | Explain whether it is a source, disagreement, inspiration, further reading, listening, or viewing | Copying articles, images, video, paywalled text, or data without rights or a proper basis |
 | **Keep status visible** | Label external, archival, original, press, licensed, generated-conceptual, review, and opinion material accurately | Hiding affiliate, gift, access, sponsorship, or relationship disclosures |
-| **Respect the reader’s agency** | Use accessible link text, preserve a visible destination, and keep external playback/media opt-in | Autoplay, deceptive embeds, paywall bypass, or a black-box feed that makes sources look like Infinity output |
-| **Curate, do not impersonate** | A well-chosen “Elsewhere” shelf can broaden the desk’s world | Automated bulk aggregation without source quality, editorial framing, or a documented data contract |
+| **Respect reader agency** | Use accessible link text, visible destinations, and opt-in external playback/media | Autoplay, deceptive embeds, paywall bypass, or a black-box feed presented as SAVRONO output |
+| **Curate, do not impersonate** | A well-chosen “Elsewhere” shelf can broaden a desk’s world | Automated bulk aggregation without source quality, editorial framing, or a documented data contract |
 
 ## Public-site delivery rule
 
-This page is a **directional charter**, not a source authorization. The existing site already has active ownership boundaries: #76 / PR #77 covers design-only page templates; #34 covers room art; #36 covers homepage assembly. Any public-site work must begin with a focused child issue and a Ready handoff that names:
+This page is a directional charter, not a source authorization. Any public-site work must begin with a focused issue and Ready handoff that names exact files, the architecture element, existing material to preserve, asset/rights metadata, source/data controls, relevant tests, desktop/phone evidence, and an independent reviewer.
 
-- exact files and a non-overlapping interface;
-- the desk or small set of desks in the first slice;
-- original/authorized asset paths, format, file-size budget, focal crop, alt text, and credit/provenance;
-- preserved routes, labels, source copy, and accessibility behavior;
-- build, focused, desktop, phone, accessibility, and performance evidence; and
-- an independent reviewer for the exact head.
-
-> **First implementation principle:** an art pack is not a public-site release, and a design approval is not a page rewrite. The work moves from desk bible → asset contract → focused source PR → independent review → `studio` merge → separate Codex-managed Sites publication.
+> An art pack is not a public-site release, and a design approval is not a page rewrite. The path is desk bible → asset/content contract → focused source PR → independent review → `studio` merge → separate Codex-managed Sites publication.
 
 ## Related records
 
-- [Editorial Charter](Editorial-Charter) — mission, integrity, content modes, and the authoritative ten-desk purpose.
-- [Brand Positioning and Marketing](Brand-Positioning-and-Marketing) — the publishing promise and public-facing brand rationale.
-- [Visual System and Layouts](Visual-System-and-Layouts) — approved Wiki visual system and conceptual layout work.
-- [Design System and Information Architecture](Design-System) — ten-section target and current source-alignment boundary.
-- [Release and Production Readiness](Release-and-Production-Readiness) — source, release, and Sites-publication distinctions.
+- [SAVRONO Publication Architecture](SAVRONO-Publication-Architecture) — controlling parent/publication/desk/product model.
+- [Editorial Charter](Editorial-Charter) — mission, integrity, and content-mode discipline.
+- [Design System](Design-System) — source-preservation and future implementation controls.
+- [Brand Positioning and Marketing](Brand-Positioning-and-Marketing) — parent-brand and publication positioning.
+- [Release and Production Readiness](Release-and-Production-Readiness) — source, release, and Sites-publication distinction.

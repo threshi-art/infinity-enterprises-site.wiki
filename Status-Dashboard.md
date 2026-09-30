@@ -4,58 +4,53 @@
 
 # Status Dashboard
 
-> **Manual reconciliation snapshot — 2026-09-29 21:50 PT.** This page is not a live monitor. Recheck linked GitHub records before acting on review, merge, closure, or publication.
+> **Manual reconciliation snapshot — 2026-09-30 PT.** This page is not a live monitor. Recheck linked GitHub records before acting on review, merge, closure, or publication.
 
 ## Executive dashboard
 
 | Signal | Snapshot | Meaning / next gate |
 | --- | --- | --- |
-| `main` | [`5dff235`](https://github.com/threshi-art/infinity-enterprises-site/commit/5dff23526646c63645868a5b10eb9ad6789c58da) | Current reviewed release branch at snapshot time |
-| `studio` | [`100340e`](https://github.com/threshi-art/infinity-enterprises-site/commit/100340e1e6ed8bb785fbd9b714578c292f12915a) | Shared delivery branch at snapshot time |
-| Branch relation | `studio` 81 commits ahead, 1 behind `main`; GitHub reports **diverged** | Release integration must deliberately reconcile the current heads; no assumed fast-forward |
-| Open issues | **74** | The complete routing roster is in [Detailed Action Plan](Detailed-Action-Plan) |
-| Open PRs | **6** | Exact heads and check snapshots appear below |
-| GitHub workflows | **CI** and **A11y gate (report-only)** active | CI runs build and `npm test`; A11y is report-only. Neither replaces named exact-head review or release authority. |
-| Branch-control signal | `main` and `studio` branch-protection endpoints not configured at snapshot | Treat review/check conditions as manual AGENTS.md gates; record current ruleset/protection state before a merge decision |
-| Published source record | `site-source.json` records Sites version 28 at `c520fc…` | GitHub cannot resolve that commit in the repository; tracked release-traceability gap ([#21](https://github.com/threshi-art/infinity-enterprises-site/issues/21)) |
+| `main` | [`5dff235`](https://github.com/threshi-art/infinity-enterprises-site/commit/5dff23526646c63645868a5b10eb9ad6789c58da) | Current release base observed during reconciliation; recheck before any merge |
+| `studio` | [`100340e`](https://github.com/threshi-art/infinity-enterprises-site/commit/100340e1e6ed8bb785fbd9b714578c292f12915a) | Shared delivery branch observed during reconciliation; recheck before integration |
+| Open issues | **76** | Full routing ledger is in [Detailed Action Plan](Detailed-Action-Plan) |
+| Open pull requests | **6** | #77, #97, #101, #103, #104, and #106 require their own current-head evidence; no aggregate conclusion is implied |
+| Architecture control | **D-01 recorded** | [#107 owner decision](https://github.com/threshi-art/infinity-enterprises-site/issues/107#issuecomment-5921665048) establishes Infinity Enterprises → SAVRONO and supersedes prior 10/14-map disputes |
+| Current source fact | `src/departments.mjs` still supplies a historical fourteen-entry data set | This is not the new SAVRONO architecture and does not authorize runtime migration |
+| GitHub workflows | **CI** plus report-only A11y gate active | Green checks are evidence only; named exact-head review and release authority remain required |
+| Published source record | `site-source.json` records Sites version 28 at `c520fc…` | GitHub cannot resolve that commit; [#21](https://github.com/threshi-art/infinity-enterprises-site/issues/21) remains a traceability gap |
 
-## Open pull-request board
+## Architecture reconciliation status
 
-| PR | Target | Exact snapshot head | State at snapshot | What is waiting for |
-| ---: | --- | --- | --- | --- |
-| [#106](https://github.com/threshi-art/infinity-enterprises-site/pull/106) | `studio` | `be71ee3` | CI ✓; A11y report ✓; `owner:manus`, `status:in-progress` | Before review, change to `status:needs-review` and record a named non-author exact-head reviewer; then review charter-doc scope only. |
-| [#104](https://github.com/threshi-art/infinity-enterprises-site/pull/104) | `studio` | `71efedd` | CI ✓; A11y report ✓; no owner/status label | Before review/merge, restore exactly one `owner:` label and `status:needs-review`; then obtain exact-head review of public repository-hygiene wording. |
-| [#103](https://github.com/threshi-art/infinity-enterprises-site/pull/103) | `main` | `13f5e71` | CI ✓; A11y report ✓; `status:needs-review`, no owner label | Before release review, restore exactly one `owner:` label; then verify candidate scope, divergence, review evidence, and merge authority at the current head. |
-| [#101](https://github.com/threshi-art/infinity-enterprises-site/pull/101) | `studio` | `971be48` | CI ✓; A11y report ✓; `owner:codex`, `status:needs-review` | Independent review and `studio` integration decision |
-| [#97](https://github.com/threshi-art/infinity-enterprises-site/pull/97) | `main` | `4d5b621` | CI ✓; A11y report ✓; `owner:forge`, `status:needs-review` | Release review; compare with newer release slice before acting |
-| [#77](https://github.com/threshi-art/infinity-enterprises-site/pull/77) | `studio` | `6710b39` | CI ✓; A11y report ✓; `owner:codex`, `status:needs-review` | Independent review and scoped integration decision |
+| Control | Disposition | Boundary |
+| --- | --- | --- |
+| Parent/publication hierarchy | **Recorded** | Infinity Enterprises is parent; SAVRONO is flagship quarterly publication |
+| SAVRONO editorial structure | **Recorded** | Cover Story; Daily Desk; Lifestyle *(working)*; MOTOR; Music; Academic Journal; Tech Lounge; In Development; About SAVRONO |
+| Former fixed ten-section map | **Historical / superseded** | Preserve as history; do not use it as current public IA |
+| Former fourteen-entry department model | **Current-source/history fact only** | Preserve/migrate only through approved future route/menu contract |
+| “Ten autonomous worlds” | **Superseded as count** | Retain only the federated visual-autonomy principle |
+| Lifestyle name | **Open owner decision** | Use Lifestyle as working label |
 
-> A green **A11y gate** is report-only by workflow configuration. Green CI/A11y evidence also does not establish visual approval, release acceptance, technical branch enforcement, or live publication.
+## Pull-request control board
 
-## Open-work distribution
-
-| Labeled owner | Open issues | Control interpretation |
-| --- | ---: | --- |
-| `owner:forge` | 37 | Primary engineering/design delivery lane; requires focused, non-overlapping slices |
-| `owner:manus` | 12 | Specialist child issues and Wiki control work; begin source work only after a complete Ready handoff on the relevant issue |
-| `owner:codex` | 6 | Release, security, and product-architecture authority lane |
-| `owner:conduit` | 5 | Data, feeds, submissions, and analytics lane |
-| `owner:chris` | 4 | Owner decisions and content/product selections |
-| `owner:ember` | 3 | Original artwork/audio asset lane |
-| `owner:puck` | 1 | Research/verification lane |
-
-Only **5** open issues carried `status:awaiting-release`, **2** carried `status:in-progress`, and **1** carried `status:needs-review` in this snapshot. Unlabeled issues must not be assumed Ready.
+| PR | Target | Architecture disposition | Current next gate |
+| ---: | --- | --- | --- |
+| [#77](https://github.com/threshi-art/infinity-enterprises-site/pull/77) | `studio` | **Preserve and update** — valuable canonical composition and Major Feature/cover studies; historical hierarchy wording needs D-01 alignment | Codex updates/rebases the design guide and obtains fresh exact-head review; no runtime change is included |
+| [#97](https://github.com/threshi-art/infinity-enterprises-site/pull/97) | `main` | **Held** — aggregate mix includes stale department-map work plus feeds/analytics/migrations | Do not merge/publish; retain evidence and use isolated candidates such as #103 |
+| [#101](https://github.com/threshi-art/infinity-enterprises-site/pull/101) | `studio` | **Blocked for rewrite** — documentation records an older hierarchy | Codex re-keys README/product plan to D-01 after reconciled spec review, then requests new exact-head review |
+| [#103](https://github.com/threshi-art/infinity-enterprises-site/pull/103) | `main` | **Independent** — no architecture-map/migration work in scope | Puck’s exact-head release review remains a distinct gate; do not hold it on #97’s mixed scope |
+| [#104](https://github.com/threshi-art/infinity-enterprises-site/pull/104) | `studio` | **Independent hygiene** — one-line public wording correction | Verify clean exact-head evidence and route to normal reviewer/merge authority |
+| [#106](https://github.com/threshi-art/infinity-enterprises-site/pull/106) | `studio` | **Governance only** — proposed charter consultation package | Keep unratified; no architecture/runtime/release authority follows until owner approves a final charter |
 
 ## Current release blockers and decision gates
 
-1. `studio` and `main` are diverged; a release must identify its exact intended source and integrate/rebase through the approved workflow.
-2. The public Sites provenance record is unresolved: version 28 names a commit GitHub cannot resolve.
-3. **Approved target:** the project instruction specifies ten public sections. **Current source:** `src/departments.mjs` still supplies fourteen entries to main navigation/home index. Block a navigation-release claim until an approved migration maps/removes the extra entries and supplies route/menu evidence.
-4. Branch-protection endpoints for `main` and `studio` are unconfigured at this snapshot; checks and review are manual gates until current technical enforcement is verified.
-5. A11y workflow reporting is valuable but explicitly non-blocking; release acceptance needs the human/authorized review gate specified in repository guidance.
-6. Several specialist child issues remain contract-blocked—not merely idle—including ambience, doors, live/financial data, maps, schedule eligibility, and submissions.
-7. Existing `/api/subscribe` and `/api/contact` source paths require candidate-specific retention/access, verification, abuse, and authorization evidence; source presence is not a live-publication claim.
+1. `studio` and `main` must be reconciled deliberately; do not assume a fast-forward or that every `studio` commit belongs in a release.
+2. The published Sites provenance record remains unresolved.
+3. No runtime navigation/migration may be claimed from D-01. A future architecture implementation needs exact route/menu/source preservation mapping, the final Lifestyle name if shown publicly, evidence, and independent review.
+4. #97 remains held; #103 is an intentionally independent no-migration release candidate and must be reviewed independently.
+5. #101 remains blocked until it is rewritten against D-01; #77 is preserved as design reference rather than discarded.
+6. Several specialist children remain contract-blocked, including ambience, doors, live/financial data, maps, schedule eligibility, and submissions.
+7. A report-only A11y pass remains valuable but is not a technical merge/publication approval.
 
 ## Refresh rule
 
-A future update must gather branch heads, compare state, open issues, open PRs, current-head checks, review-comment evidence, branch-protection/ruleset state, and Sites provenance from **one timestamped GitHub snapshot**. It must state what it does **not** verify. See [Wiki and Dashboard Maintenance](Wiki-and-Dashboard-Maintenance) and [Future Watchtower](Future-Watchtower).
+A future update must gather branch heads, compare state, open issues, open PRs, current-head checks, review-comment evidence, branch-protection/ruleset state, Sites provenance, and any changed architecture decision from **one timestamped GitHub snapshot**. State what it does **not** verify. See [Wiki and Dashboard Maintenance](Wiki-and-Dashboard-Maintenance) and [Future Watchtower](Future-Watchtower).

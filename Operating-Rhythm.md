@@ -2,9 +2,9 @@
 
 > **OPERATING RHYTHM** · Infinity control record · [Wiki Visual Page System](Wiki-Visual-Page-System)
 
-# Operating Rhythm — quarterly issues, gates, and sprints
+# Operating Rhythm — SAVRONO quarterly issues, gates, and sprints
 
-> **Owner direction captured 2026-09-30:** Infinity does not automate taste. It automates the machinery surrounding taste. The fleet researches, organizes, prepares, assembles, tests, publishes, monitors, and learns. **The Publisher chooses what Infinity is.**
+> **Owner direction captured 2026-09-30:** Infinity Enterprises does not automate taste. It automates the machinery surrounding taste. The fleet researches, organizes, prepares, assembles, tests, publishes, monitors, and learns. **The Publisher chooses what SAVRONO is.**
 
 ![Quarterly issue rhythm: three 30-day production gates leading to launch, followed by three sustaining months that overlap the next issue’s production](assets/quarterly-issue-rhythm.png)
 
@@ -12,7 +12,7 @@
 
 ## Purpose and boundary
 
-Infinity is a **digital-first quarterly publication and creative studio**. An issue is a recognizable editorial edition: its cover posture, primary visual language, major package, and desk-level journeys remain substantially stable for the quarter. Approved corrections, defects, dynamic data, feeds, operational improvements, and secondary material may still change when the evidence and release rules permit.
+**SAVRONO** is Infinity Enterprises’ **digital-first quarterly publication**. An issue is a recognizable editorial edition: its Cover Story posture, primary visual language, major package, and desk-level journeys remain substantially stable for the quarter. Approved corrections, defects, dynamic data, feeds, operational improvements, and secondary material may still change when the evidence and release rules permit.
 
 This record creates the **publication clock**. It does **not** replace the existing [Project Master Phasing Plan](Project-Master-Phasing-Plan), which remains the separate engineering/source-release clock. It does not enable a scheduled bot, a public calendar, a new route, a contributor relationship, rights clearance, or a ChatGPT Sites publication.
 
@@ -73,7 +73,7 @@ Each issue has three **30-day gates**. Every gate uses four 7-day sprints (28 da
 | Sprint | Objective | Fleet prepares | Publisher / human checkpoint | Exit artifact |
 | --- | --- | --- | --- | --- |
 | `G1S1` — Ingest | Capture raw signals without laundering their origin | Links, saved stories, papers, music discoveries, images, public data, pitches, field notes, candidate places, objects, technologies, and source metadata | None required beyond scope/priority correction | Dated intake ledger with original source and status |
-| `G1S2` — Classify | Determine the potential editorial home and risk posture | Desk/room placement, content mode, source type, freshness, initial claim/right/safety flags, duplication check | Resolve obvious routing conflicts | Candidate map; no claim that work is commissioned or publishable |
+| `G1S2` — Classify | Determine the potential editorial home and risk posture | SAVRONO destination or legacy-source-material placement, content mode, source type, freshness, initial claim/right/safety flags, duplication check | Resolve obvious routing conflicts | Candidate map; no claim that work is commissioned or publishable |
 | `G1S3` — Enrich | Give promising signals enough context to be judged | Source trail, counterpoint, history, public evidence, alternatives, early visual/audio/rights notes, possible external references | Identify what must be verified or obtained by a human | Research packet with gaps and limits visible |
 | `G1S4` — Editorial triage | Turn abundance into a deliberate shortlist | Candidate cards, effort/risk estimate, desk fit, possible format, story question, “why now,” and defer/kill rationale | **Publisher selects, defers, redirects, or kills** | Provisional issue shortlist and next-gate briefs |
 | `G1C` — Gate closeout | Record the decision and create clean inputs for G2 | Decision list, unresolved questions, ownership and evidence gaps | Confirm only approved candidates advance | Gate-close memo and G2 entry list |
@@ -82,10 +82,10 @@ Each issue has three **30-day gates**. Every gate uses four 7-day sprints (28 da
 
 | Sprint | Objective | Fleet prepares | Publisher / human checkpoint | Exit artifact |
 | --- | --- | --- | --- | --- |
-| `G2S1` — Story architecture | Define the editorial promise before drafting at scale | Thesis/question, angle options, reader promise, desk/room treatment, source plan, named editor/accountability need | Correct the premise before production begins | Approved working brief or explicit hold |
+| `G2S1` — Story architecture | Define the editorial promise before drafting at scale | Thesis/question, angle options, reader promise, SAVRONO desk treatment, source plan, named editor/accountability need | Correct the premise before production begins | Approved working brief or explicit hold |
 | `G2S2` — Research & rights | Separate what is known, inferable, desired, and unavailable | Citation/source packet, factual uncertainty, rights/provenance plan, disclosure needs, named-human work needed, external-link rationale, and a per-asset clearance/disposition draft | Decide whether the material has an honest path to publication | Evidence and rights readiness status |
 | `G2S3` — Treatment & visual direction | Design the experience appropriate to the desk—not a generic site template | Draft outlines, titles, visual concepts, crop/alt/credit plan, responsive treatment, sound/video conditions, cross-links and “Elsewhere” candidates | Approve the treatment direction or return it for revision | Desk-specific production treatment |
-| `G2S4` — Slate review | Convert treatments into a coherent issue slate | Cover/major-feature options, desk package count, dependencies, production capacity, risk register, explicit tradeoffs | **Publisher approves, revises, defers, or kills** | Authorized production slate; no publication claim |
+| `G2S4` — Slate review | Convert treatments into a coherent issue slate | Cover Story options, desk packages, dependencies, production capacity, risk register, explicit tradeoffs | **Publisher approves, revises, defers, or kills** | Authorized production slate; no publication claim |
 | `G2C` — Gate closeout | Freeze what is allowed to enter production and make exceptions visible | Scope ledger, decision record, source/rights exceptions, Ready-card needs | Confirm G3 entry conditions | Production handoff package |
 
 ### Gate 3 — Agentic Production & Candidate
@@ -209,6 +209,6 @@ If Infinity later measures the percentage, the denominator must be a named inven
 - [Integrated Milestone Schedule](Integrated-Milestone-Schedule) — evidence gates for current source/release work.
 - [How We Work](How-We-Work) — issue, Ready-card, PR, review, release, and publication controls.
 - [Change Log and Records](Change-Log-and-Records) — durable issue/Ready-card/PR/change-notice traceability.
-- [Editorial Charter](Editorial-Charter) — the ten-desk purpose and integrity standard the quarterly issue must serve.
-- [Ten Magazines, One Publisher](Federated-Editorial-Worlds) — autonomous desk journeys inside the shared publisher house.
+- [Editorial Charter](Editorial-Charter) — SAVRONO’s editorial promise, integrity standard, and named publication structure.
+- [Federated Editorial Worlds](Federated-Editorial-Worlds) — distinct desk journeys inside shared publisher standards, without a fixed count or autonomy requirement.
 - [Decision Register](Decision-Register) — authoritative owner decisions and unresolved decision items.

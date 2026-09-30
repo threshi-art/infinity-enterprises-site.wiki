@@ -4,7 +4,7 @@
 
 # Wiki visual assets
 
-These assets are original visual material for the Infinity Enterprises **GitHub Wiki control center**. They are not public-site source assets, product screenshots, deployment evidence, or reportage.
+These assets are original visual material for the Infinity Enterprises **GitHub Wiki control center**. They support the Wiki’s orientation records—including the parent/publication distinction in [SAVRONO Publication Architecture](../SAVRONO-Publication-Architecture)—but are not public-site source assets, product screenshots, deployment evidence, or reportage.
 
 | Asset | Type | Purpose | Provenance |
 | --- | --- | --- | --- |

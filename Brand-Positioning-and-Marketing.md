@@ -10,11 +10,11 @@
 
 ## The brand idea
 
-**Infinity Enterprises is an editorial universe for people who want to see the connections between systems, culture, motion, taste, technology, and the work still becoming real.**
+**Infinity Enterprises is the parent company behind an editorial universe for people who want to see the connections between systems, culture, motion, taste, technology, and the work still becoming real. SAVRONO is its flagship quarterly publication.**
 
 The brand should feel like a place of **orientation rather than noise**: a magazine with atmosphere, but also a point of view; ambitious in scope, but disciplined about evidence; culturally fluent, but never empty of structure.
 
-The [Editorial Charter](Editorial-Charter) provides the owner-directed editorial mission behind this positioning: the sensory invitation, serious work standard, ten-desk purpose, and integrity commitments that make the visual language accountable.
+The [Editorial Charter](Editorial-Charter) provides the owner-directed editorial mission behind this positioning: the sensory invitation, serious work standard, named SAVRONO structure, and integrity commitments that make the visual language accountable.
 
 | Brand tension | The Infinity answer |
 | --- | --- |
@@ -27,9 +27,9 @@ The [Editorial Charter](Editorial-Charter) provides the owner-directed editorial
 
 | Element | Working definition |
 | --- | --- |
-| **Category** | Editorial magazine and project-led cultural platform |
+| **Category** | Infinity Enterprises parent brand; SAVRONO flagship editorial publication and project-led cultural platform |
 | **Audience intent** | Curious generalists, builders, practitioners, and readers who move across culture, systems, technology, design, and public life |
-| **Core promise** | Make complex worlds more legible—and more worth exploring |
+| **Core promise** | Make complex worlds more legible—and more worth exploring, without flattening SAVRONO’s distinct editorial desks |
 | **Editorial posture** | Curious, exacting, atmospheric, and candid about evidence, uncertainty, and provenance |
 | **Desired feeling** | A quiet room with a long view: calm enough to think, rich enough to discover something new |
 | **What it is not** | A generic SaaS brand, a fake intelligence service, a loud futurist feed, or a sterile academic archive |

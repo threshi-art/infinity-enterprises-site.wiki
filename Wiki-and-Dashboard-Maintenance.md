@@ -17,7 +17,7 @@ The documented current refresh mode is **manual reconciliation**. It exists to p
 3. Reconcile every listed PR/issue count with the roster in [Detailed Action Plan](Detailed-Action-Plan).
 4. State what the snapshot cannot verify: unpublished local work, private data, live Sites behavior not observed, or a human acceptance decision absent its record.
 5. Update volatile current state only in the dashboard/action plan; historical pages should link there instead of duplicating counts.
-6. Validate navigation, internal links, the ten-section IA statement, and absence of sensitive/local-machine material.
+6. Validate navigation, internal links, the dated [SAVRONO Publication Architecture](SAVRONO-Publication-Architecture), historical-map supersession labels, preservation of factual current-source inventory, and absence of sensitive/local-machine material.
 7. Commit/push ordinary Wiki history with a factual message. Never force-push to hide a correction.
 
 ## Page freshness conventions

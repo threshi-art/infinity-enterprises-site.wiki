@@ -36,7 +36,7 @@ flowchart LR
 | --- | --- | --- |
 | Shared Worker build | Generated Worker fails or output is absent | `npm ci`, `npm run build`, output verification |
 | Existing tests | Test suite regresses despite build success | Explicit `npm test` output at candidate SHA |
-| Navigation and public IA | Unapproved section, lost route, or broken menu | Route/menu inventory and ten-section review |
+| Navigation and public IA | Unapproved structure, lost route, broken menu, or legacy-map regression | Route/menu/source-preservation inventory and SAVRONO-structure review, including Daily Desk/Lifestyle hierarchy and open Lifestyle naming boundary |
 | Responsive layout | Phone overflow, clipped controls, inaccessible states | Desktop and phone captures/measurements at affected interfaces |
 | Keyboard and dialogs | Focus loss, traps, escape/key handler errors | Keyboard-only flow and dialog/focus-restoration checks |
 | Motion and sound | Autoplay, silent preference violation, motion discomfort | Reduced-motion check; sound-off default; ready-asset/opt-in behavior |

@@ -15,7 +15,7 @@
 
 ## What is superseded
 
-- Nine-section, ten-room, or fourteen-department navigation descriptions that conflict with the project-instruction **ten-section public magazine target**.
+- Nine-section, ten-room, or fourteen-department navigation descriptions that conflict with the current [SAVRONO Publication Architecture](SAVRONO-Publication-Architecture).
 - Statements that a design pack, mock, or historical issue order itself authorizes production implementation.
 - Dated status claims about open/closed work, owners, PRs, checks, or release state.
 
@@ -23,7 +23,7 @@
 
 | Historical need | Current record |
 | --- | --- |
-| Public information architecture and visual guardrails | [Design System](Design-System) |
+| Public information architecture and visual guardrails | [SAVRONO Publication Architecture](SAVRONO-Publication-Architecture) and [Design System](Design-System) |
 | Program sequencing | [Project Master Phasing Plan](Project-Master-Phasing-Plan) |
 | Current work mapping | [Detailed Action Plan](Detailed-Action-Plan) |
 | Design ownership and decision gates | [Workstream Ownership](Workstream-Ownership) and [Decision Register](Decision-Register) |
