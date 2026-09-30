@@ -26,6 +26,7 @@ The public publication is [Infinity Enterprises](https://infinity-enterprises.in
 | Page | Use it for |
 | --- | --- |
 | [Editorial Charter](Editorial-Charter) | Owner-directed mission, ten-desk purpose, sensory/editorial standards, future direction, and integrity commitments |
+| [Ten Magazines, One Publisher](Federated-Editorial-Worlds) | Owner-approved federated-house principle: ten autonomous desk journeys, their working visual worlds, and honest outward-reference rules |
 | [Design System](Design-System) | Project-instruction IA target, current-source alignment gap, visual guardrails, and historical SOVRANO boundary |
 | [Brand Positioning and Marketing](Brand-Positioning-and-Marketing) | Approved Wiki visual rationale, editorial positioning, marketing territories, and public-adoption guardrails |
 | [Quality and Evidence](Quality-and-Evidence) | Current CI, test, accessibility, visual-review, security/data, and evidence rules |

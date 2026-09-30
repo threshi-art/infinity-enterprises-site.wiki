@@ -103,7 +103,7 @@ The visual direction documented here—rich desks and cards, high-desire editori
 | **Sonic by consent** | Music, ambience, and moving image create a room without trapping the reader in it; visible controls, sound-off defaults, captions, and reduced-motion alternatives are required |
 | **Image as argument** | Use high-quality original/licensed photography, illustration, and video to make a case for attention—not as unrelated decoration |
 | **Texture before density** | Let a reader enter through a scene, object, face, route, or sound before asking them to process a wall of information |
-| **Distinct rooms, shared house** | A MOTOR story can have metal, speed, and archive; Food can be lush and tactile; the Daily Desk can be alert and exact—without each page becoming a different product |
+| **Autonomous desks, shared publisher** | Infinity is a house of ten mini-magazines: a MOTOR reader need not become a Culture reader, and a Daily Desk reader need not enter Music. The shared shell carries trust, proof, provenance, and orientation; each desk owns its own visual logic, pace, references, and point of view. |
 | **Warmth with a trail of evidence** | The sensory layer earns attention; citations, sourcing, authorship, timestamps, and corrections earn trust |
 | **No dead air** | Every image, ambient layer, card, or interaction should clarify mood, navigation, evidence, or discovery. If it does none of those, it does not belong |
 
@@ -167,6 +167,7 @@ This charter records the owner’s editorial direction for planning, design crit
 ## Related records
 
 - [Brand Positioning and Marketing](Brand-Positioning-and-Marketing) — brand promise, visual language, marketing guardrails, and public-adoption gate.
+- [Ten Magazines, One Publisher](Federated-Editorial-Worlds) — owner-approved autonomous desk journeys, visual-world bibles, and honest outward-reference protocol.
 - [Design System and Information Architecture](Design-System) — authoritative ten-section public map and source-alignment constraints.
 - [Visual System and Layouts](Visual-System-and-Layouts) — original Wiki visuals, diagrams, and asset rules.
 - [Quality and Evidence](Quality-and-Evidence) — how current evidence and release claims are handled.

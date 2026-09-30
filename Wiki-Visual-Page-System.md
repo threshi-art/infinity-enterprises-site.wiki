@@ -56,6 +56,7 @@ This is deliberate—not a fake dashboard. The visual layer establishes **identi
 | **Evidence / release** | Quality, QA, release readiness, change records | Precision, hierarchy, traceability |
 | **Governance / decision** | Roles, ownership, decisions, workstreams | Calm authority, explicit responsibility |
 | **Design / brand** | Editorial Charter, Design System, brand narrative, visual system | Atmospheric but legible; provenance first |
+| **Federated editorial direction** | Ten Magazines, One Publisher | One accountable publishing house; intentionally autonomous desk worlds |
 | **Archive / reference** | Historical releases, redesign plan, stable predecessor links | Clearly historical, never mistaken for current state |
 | **Future / operations** | Watchtower, automation, maintenance, parking lot | Honest about proposals and activation state |
 

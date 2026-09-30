@@ -11,6 +11,7 @@
 **Editorial identity**
 
 - [Editorial Charter](Editorial-Charter)
+- [Ten Magazines, One Publisher](Federated-Editorial-Worlds)
 - [Brand Positioning and Marketing](Brand-Positioning-and-Marketing)
 - [Visual System and Layouts](Visual-System-and-Layouts)
 
