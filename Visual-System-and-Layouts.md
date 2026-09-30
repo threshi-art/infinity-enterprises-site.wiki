@@ -49,6 +49,12 @@ The layout separates four concerns: **authority**, **work orchestration**, **qua
 
 The ladder makes the most important distinction visible: source work, checks, review, `studio` integration, `main` release, ChatGPT Sites publication, and public verification are distinct states. A green workflow or GitHub merge is not rendered as a publication outcome.
 
+## Quarterly issue rhythm
+
+![Quarterly issue rhythm](assets/quarterly-issue-rhythm.png)
+
+The [Operating Rhythm](Operating-Rhythm) diagram makes a different distinction visible: the quarterly publication clock has three 30-day production gates, a G3 closeout that hands a candidate into separately controlled source/publication paths, and a sustaining period that overlaps the next issue’s intake. It is a planning and orientation model, not a production schedule, release claim, or automation configuration.
+
 ## Layout conventions
 
 - Use the shared full-width control-record frame at the top of every substantive Wiki page.

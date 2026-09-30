@@ -14,6 +14,7 @@ The public publication is [Infinity Enterprises](https://infinity-enterprises.in
 | --- | --- |
 | [Status Dashboard](Status-Dashboard) | Timestamped GitHub reconciliation: branches, PRs, issues, checks, and release blockers |
 | [Control Tower](Control-Tower) | Workstream-level priorities, gates, and delivery lanes |
+| [Operating Rhythm](Operating-Rhythm) | Owner-directed quarterly publication clock: three 30-day gates, four weekly sprints per gate, launch/sustain overlap, and decision-ready logging |
 | [Team Roles](Team-Roles) | Authority, responsibility, accountability, and contribution roles |
 | [Workstream Ownership](Workstream-Ownership) | Snapshot-bounded workstream routing and dependencies |
 | [Project Master Phasing Plan](Project-Master-Phasing-Plan) | Gate-based program sequencing; no invented percentage complete |

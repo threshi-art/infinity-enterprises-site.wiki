@@ -54,5 +54,6 @@ This convention is documentation and traceability; it does not alter GitHub’s 
 | Date | Record | State | Summary | Evidence / authority |
 | --- | --- | --- | --- | --- |
 | 2026-09-29 | WIKI-CN-001 | Proposed refresh package | Replaces stale Wiki snapshot model with controlled manual reconciliation, risk, decision, release, and automation records | Bounded factual review required before final Wiki publish |
+| 2026-09-30 | WIKI-CN-002 | Owner-directed operating model | Adds the quarterly publication clock: three 30-day gates, four weekly sprints per gate, protected closeouts, G3 source/publication handoff, sustain overlap, and `I<YY>Q<1–4>-G<1–3>S<1–4>` / `I<YY>Q<1–4>-G<1–3>C` checkpoint conventions | [Operating Rhythm](Operating-Rhythm); owner direction captured 2026-09-30; no source, automation, or live-publication change |
 
 Update this table only for material governance/release/Wiki-control changes. Routine issue activity stays in GitHub.

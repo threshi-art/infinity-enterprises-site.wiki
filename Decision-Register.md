@@ -13,6 +13,7 @@
 | S-01 | The target public magazine map has **ten sections**: The Daily Desk, Culture, MOTOR, Food, The Practice, Music, The Academic Journal, Tech Lounge, In Development, and About. | Current project instruction | New public navigation/design work targets this map. It does **not** assert that current source navigation is already aligned. |
 | S-02 | `Agentic@Enigmas` is the Daily Desk opinion room. | Current project instruction | Do not create a competing top-level department for it. |
 | S-03 | GitHub source and ChatGPT Sites publication are separate states. | Repository guidance and [Release and Production Readiness](Release-and-Production-Readiness) | Do not represent a commit/PR/merge as a live deployment. |
+| S-04 | Infinity uses a quarterly **publication clock** with three 30-day gates, four weekly sprints per gate, a two-day gate closeout, and separate launch sustain; the Publisher makes editorial choices while the engineering/release lifecycle remains separate. | Owner direction captured 2026-09-30 and [Operating Rhythm](Operating-Rhythm) | Use `I<YY>Q<1–4>-G<1–3>S<1–4>` checkpoint identifiers for publication planning; do not treat the identifier, a completed gate, or an internal working date as source-release, Sites-publication, or public-calendar authority. |
 
 ## Operating constraints pending formal ratification
 

@@ -17,6 +17,7 @@
 
 **Governance and delivery**
 
+- [Operating Rhythm](Operating-Rhythm)
 - [Team Roles](Team-Roles)
 - [Workstream Ownership](Workstream-Ownership)
 - [Project Master Phasing Plan](Project-Master-Phasing-Plan)

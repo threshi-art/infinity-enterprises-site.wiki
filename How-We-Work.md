@@ -30,6 +30,7 @@ This page is the compact operating agreement. Repository files, the linked issue
 
 - [Team Roles](Team-Roles)
 - [Workstream Ownership](Workstream-Ownership)
+- [Operating Rhythm](Operating-Rhythm)
 - [Detailed Action Plan](Detailed-Action-Plan)
 - [Quality and Evidence](Quality-and-Evidence)
 - [Release and Production Readiness](Release-and-Production-Readiness)

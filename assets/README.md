@@ -17,5 +17,6 @@ These assets are original visual material for the Infinity Enterprises **GitHub 
 | `control-center-map.mmd` / `.png` | Deterministic Mermaid diagram | Wiki control-surface map | Authored from Wiki information architecture |
 | `release-evidence-ladder.mmd` / `.png` | Deterministic Mermaid diagram | Source-to-publication evidence model | Authored from documented release process |
 | `brand-story-system.mmd` / `.png` | Deterministic Mermaid diagram | Brand promise, expression, and reader-trust relationship map | Authored from the approved Wiki brand narrative |
+| `quarterly-issue-rhythm.mmd` / `.png` | Deterministic Mermaid diagram | Quarterly issue clock: three production gates, G3 closeout handoff, launch, sustain, and next-cycle overlap | Authored from owner-directed operating rhythm; a planning model, not public publication evidence |
 
 When modifying an asset, update this record with purpose, source/provenance, date, and the affected Wiki page.

@@ -14,7 +14,7 @@ The package modernizes all predecessor Wiki pages, adds program-control and visu
 
 ## Recommended review path
 
-1. Begin with [Home](Home), [Status Dashboard](Status-Dashboard), and [Control Tower](Control-Tower).
+1. Begin with [Home](Home), [Status Dashboard](Status-Dashboard), [Control Tower](Control-Tower), and [Operating Rhythm](Operating-Rhythm) for the current program, evidence, and quarterly-publication control surfaces.
 2. Verify the distinction between the ten-section **project-instruction target** and the current fourteen-entry source navigation in [Design System](Design-System), [Decision Register](Decision-Register), and [Detailed Action Plan](Detailed-Action-Plan).
 3. Review release, evidence, and operational safeguards in [Quality and Evidence](Quality-and-Evidence), [Release and Production Readiness](Release-and-Production-Readiness), [Automation and Operations Register](Automation-and-Operations-Register), and [Risk Register](Risk-Register).
 4. Confirm every open work item is routed in [Detailed Action Plan](Detailed-Action-Plan) and the work lanes are snapshot-bounded in [Workstream Ownership](Workstream-Ownership).
@@ -35,13 +35,13 @@ Three read-only, bounded review passes examined the complete draft:
 
 | Check | Result |
 | --- | --- |
-| Markdown inventory | 32 framed substantive pages, one framed asset-provenance page, and two shared navigation/footer partials |
+| Markdown inventory | 34 framed substantive pages, one framed asset-provenance page, and two shared navigation/footer partials |
 | Internal Wiki links | 0 unresolved targets |
 | Open issues routed at snapshot | 74 of 74 |
 | Open pull requests routed at snapshot | 6 of 6 |
 | Markdown hygiene / diff check | Passed |
 | Credentials, local paths, hosting IDs, and restricted machine detail scan | No findings |
-| Brand and visual layer | Owner-approved Wiki positioning rationale; original emblem, hero art, layout concept, shared page frame, and three deterministic diagrams; all labelled as non-operational orientation material |
+| Brand and visual layer | Owner-approved Wiki positioning rationale; original emblem, hero art, layout concept, shared page frame, and four deterministic diagrams; all labelled as non-operational orientation material |
 | Future Watchtower | Clearly proposed only; no trigger or automation was enabled |
 
 ## How to provide a bounded review

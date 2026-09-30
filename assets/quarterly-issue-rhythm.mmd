@@ -1,0 +1,22 @@
+%%{init: {'theme':'base','themeVariables':{'background':'#102435','primaryColor':'#1d3141','primaryTextColor':'#f5f0e8','primaryBorderColor':'#c98b55','lineColor':'#b9d6d4','secondaryColor':'#273849','tertiaryColor':'#f5f0e8','fontFamily':'Georgia, serif'}}}%%
+flowchart LR
+  subgraph P[90-DAY ISSUE PRODUCTION]
+    direction LR
+    G1["G1 · INTAKE<br/>30 days<br/>S1 Ingest · S2 Classify<br/>S3 Enrich · S4 Triage<br/>+ 2-day closeout"]
+    G2["G2 · EDITORIAL SHAPING<br/>30 days<br/>S1 Architecture · S2 Rights<br/>S3 Treatment · S4 Slate<br/>+ 2-day closeout"]
+    G3["G3 · CANDIDATE<br/>30 days<br/>S1 Produce · S2 Integrate<br/>S3 Verify · S4 Lock<br/>+ 2-day G3C: source/publication handoff"]
+    G1 --> G2 --> G3
+  end
+  L["LAUNCH<br/>Separate public verification"]
+  subgraph S[SUSTAIN + LEARN]
+    direction LR
+    M1["M1<br/>Stabilize"] --> M2["M2<br/>Selective refresh"] --> M3["M3<br/>Learn + seed next issue"]
+  end
+  G3 --> L --> M1
+  L -. next issue begins at T−90 during sustain/runway .-> G1
+  classDef gate fill:#1d3141,color:#f5f0e8,stroke:#c98b55,stroke-width:2px;
+  classDef launch fill:#f5f0e8,color:#102435,stroke:#c98b55,stroke-width:3px;
+  classDef sustain fill:#24394b,color:#f5f0e8,stroke:#b9d6d4,stroke-width:1.5px;
+  class G1,G2,G3 gate;
+  class L launch;
+  class M1,M2,M3 sustain;
