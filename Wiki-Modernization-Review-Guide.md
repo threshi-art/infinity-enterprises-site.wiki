@@ -25,13 +25,13 @@ Three read-only, bounded review passes examined the complete draft:
 | --- | --- |
 | Release, automation, and source controls | CI now correctly records `npm test`; manual branch-control state is explicit; PR handoff-label defects are blocking; existing user-data source paths are release-gated; Watchtower review-evidence rules are fail-closed. |
 | Information architecture and governance | Ten sections are correctly presented as a project-instruction target rather than unsupported owner attribution; decision records distinguish standing instruction, operating constraints, and formal decisions; release authority is singular and clear. |
-| Navigation, completeness, privacy, and visual orientation | All 31 control pages resolve internally; predecessor pages are mapped; local-operation detail is removed; volatile ownership is timestamp-bounded; original visuals are labelled; 74 issues and 6 PRs are fully mapped at the stated snapshot. |
+| Navigation, completeness, privacy, and visual orientation | All published control/navigation files resolve internally; predecessor pages are mapped; local-operation detail is removed; volatile ownership is timestamp-bounded; original visuals are labelled; 74 issues and 6 PRs are fully mapped at the stated snapshot. |
 
 ## Validation record
 
 | Check | Result |
 | --- | --- |
-| Main Wiki control pages | 31 pages, plus an asset provenance record |
+| Markdown inventory | 31 root control/navigation files, plus one asset-provenance record |
 | Internal Wiki links | 0 unresolved targets |
 | Open issues routed at snapshot | 74 of 74 |
 | Open pull requests routed at snapshot | 6 of 6 |
