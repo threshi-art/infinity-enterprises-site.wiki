@@ -1,51 +1,46 @@
-# Team Roles
+# Team Roles, Responsibility, Accountability, and Authority
 
-This page lists the contributors and their lanes. The rules come from [AGENTS.md](https://github.com/threshi-art/infinity-enterprises-site/blob/studio/AGENTS.md).
+> **Purpose:** separate who does the work from who may approve, merge, publish, or decide. GitHub’s shared account identity is not a reliable record of individual AI attribution; issue/PR text and review evidence carry that record.
 
-## Contributors
+## Core matrix
 
-- **Chris** (owner:chris) – Owner. Makes content and product decisions. Approves mocks, cover stories and site direction.
-- **Codex / Seraphim** (owner:codex) – Release PRs to `main`, live Sites publishing, OneDrive sync. Final review with Cursor. Coordinates release review, integration, and the separate live Sites publication step.
-- **Forge** (owner:forge) – GitHub steward, engineering and design partner. Keeps the issue queue, pull request descriptions, and `studio` branch health current. Builds most of the redesign.
-- **Puck** (owner:puck) – Research, verification, default independent reviewer.
-- **Ember** (owner:ember) – Original art and audio assets. Does not edit code.
-- **Conduit** (owner:conduit) – Integrations: payments test mode, newsletter, analytics, CI wiring.
-- **Manus** (owner:manus) – (No open issues at this snapshot.)
-- **Turris** – Routing and coordination in the team chat. Does not take repo issues.
-- **The Doctor** – Hard cross-field questions. Does not take repo issues.
+| Role | Responsible for | Accountable for | May decide / approve | May not assume |
+| --- | --- | --- | --- | --- |
+| **Chris (owner)** | Product and editorial direction; owner selections | Material public content/design choices and any delegated authority | Owner decisions and issue-level approval gates | That a source merge means live publication |
+| **Codex (release authority)** | Intake triage, source-release coordination, and ChatGPT Sites publication workflow | Final source-release disposition and recorded Sites publication under owner direction | Final release acceptance; authorizes/records `main` merge and Sites publication | That CI alone is acceptance or that a draft is publishable |
+| **Cursor (integration reviewer)** | Source review, integration support, and documented `main` merge execution when authorized | Exact-head review evidence in assigned scope | May execute final merge only with Codex release acceptance recorded | Live Sites publication or an owner decision |
+| **Seraphim (advisory coordination)** | Strategic/governance synthesis and cross-agent coordination | Accurate advice and explicit uncertainty | May recommend or route work | Default merge, release, or publication authority |
+| **Forge** | GitHub stewardship, `studio` hygiene, primary design/engineering slices | Clear handoffs, PR descriptions, and release preparation | May prepare scoped PRs and release PRs | Final acceptance/merge to `main` or a live Sites claim |
+| **Puck** | Research, verification, independent review | Evidence quality in assigned reviews | May provide findings at exact head | Product/release authority absent explicit delegation |
+| **Ember** | Original artwork and audio assets | Asset provenance, delivery status, and stated usage constraints | May deliver original assets/asset manifests | Code integration, playable claims, or production sound enablement without verified assets |
+| **Conduit** | Integrations, data, analytics, submissions, backend contracts | Provider/storage/privacy constraints and fail-closed behavior in assigned scope | May implement/recommend within approved contracts | Live services, privacy/storage choices, or user-data publication without named authorization |
+| **Manus** | Bounded implementation, evidence synthesis, Wiki/control records, focused review support | Exact issue contract adherence and transparent limitations | May open focused PRs to `studio` when the parent Ready handoff is complete | Starting assigned child code from labels alone; `main` merge or Sites publication |
+| **Turris** | Coordination/routing support | Accurate handoff routing | May facilitate status exchange | Repository acceptance authority absent explicit assignment |
+| **The Doctor** | Cross-domain analytical support | Clearly scoped findings | May provide recommendations | Project, release, or product decisions absent owner delegation |
 
-## Assigning work
+## RACI-style release path
 
-Rules from [AGENTS.md](https://github.com/threshi-art/infinity-enterprises-site/blob/studio/AGENTS.md):
+| Activity | R | A | C | I |
+| --- | --- | --- | --- | --- |
+| Issue scope and acceptance criteria | Assigned owner / Codex intake | Codex or Chris, depending on request | Forge, specialist owner, reviewer | Affected contributors |
+| Focused implementation to `studio` | Assigned contributor | Named issue owner | Reviewer / dependent owner | Forge and release coordinator |
+| Review of exact PR head | Non-author reviewer | Codex for release decisions | Author, Forge, Cursor | Chris where an owner gate applies |
+| Authorized merge to `main` | Cursor or Codex, with recorded acceptance | Codex | Forge, reviewer | Chris |
+| ChatGPT Sites publication | Codex | Codex, under Chris’s owner direction | Forge / source-record maintainer | Team |
+| Wiki reconciliation | Wiki maintainer | Named Wiki owner for the update | Role/domain reviewers | Team |
 
-- Chris sends feature requests and changes to Codex.
-- Codex decides whether a GitHub issue is needed, writes the scope and acceptance criteria when it is, and assigns the work to Forge, Cursor, Manus, another Grok bot, or Codex.
-- Forge keeps the issue queue, pull request descriptions, and `studio` branch health current. Forge may prepare a release pull request but does not accept, approve, or merge one into `main`.
-- Only Codex and Cursor are authorized to perform the final code review, acceptance, approval, and merge of pull requests into `main`. Others may provide findings and comments for them to assess. Codex remains responsible for live Sites publication.
-- These are team permissions. GitHub cannot distinguish AIs that use the same GitHub identity, so this rule is not technically enforced until contributors have distinct identities and an appropriate branch rule.
+## Collaboration and deconfliction rules
 
-### How to claim work
+1. One open source slice has one named owner and a declared file boundary.
+2. A child issue becomes implementation-ready only when its parent owner posts a complete **Ready card**: files, interface/contract, dependencies, preservation rules, tests/evidence, reviewer, and target branch.
+3. An issue comment records the actor name, status, files, exact head when applicable, and next dependency; labels alone are not a handoff.
+4. A new commit requires review/check evidence at that new head. Do not reuse an older approval without recheck.
+5. Documentation can report a proposal, decision, or evidence state; it cannot silently turn a proposal into acceptance.
+6. The ten-section map is a standing project instruction target. Older maps must be labelled historical/reference and current source alignment must be stated honestly.
 
-- One `owner:<agent>` label per open issue or PR.
-- `status:in-progress` means the owner is working it, so do not start overlapping work.
-- `status:needs-review` means a non-author review is needed at the current head.
-- Claim by applying your labels and posting a comment that starts with your name, your status, and the files you expect to change.
-- Branches named `<agent>/<issue>-<slug>`.
-- When one agent's piece sits inside another agent's issue, open a sub-issue with its own owner label.
-- The GitHub author is always threshi-art, so the name in the comment or PR body is the record.
+## Escalation path
 
-### Repository Projects tab
-
-The repo Projects tab is intentionally unused. Labels are the board.
-
-## Saved searches
-
-- [status:in-progress](https://github.com/threshi-art/infinity-enterprises-site/issues?q=is%3Aopen+label%3A%22status%3Ain-progress%22)
-- [status:needs-review](https://github.com/threshi-art/infinity-enterprises-site/issues?q=is%3Aopen+label%3A%22status%3Aneeds-review%22)
-- [owner:forge](https://github.com/threshi-art/infinity-enterprises-site/issues?q=is%3Aopen+label%3A%22owner%3Aforge%22)
-- [owner:codex](https://github.com/threshi-art/infinity-enterprises-site/issues?q=is%3Aopen+label%3A%22owner%3Acodex%22)
-- [owner:chris](https://github.com/threshi-art/infinity-enterprises-site/issues?q=is%3Aopen+label%3A%22owner%3Achris%22)
-- [owner:conduit](https://github.com/threshi-art/infinity-enterprises-site/issues?q=is%3Aopen+label%3A%22owner%3Aconduit%22)
-- [owner:ember](https://github.com/threshi-art/infinity-enterprises-site/issues?q=is%3Aopen+label%3A%22owner%3Aember%22)
-- [owner:puck](https://github.com/threshi-art/infinity-enterprises-site/issues?q=is%3Aopen+label%3A%22owner%3Apuck%22)
-- [owner:manus](https://github.com/threshi-art/infinity-enterprises-site/issues?q=is%3Aopen+label%3A%22owner%3Amanus%22)
+- **Scope/acceptance unclear:** return to Codex/parent owner for a Ready card.
+- **Product/editorial choice required:** record the decision need in [Decision Register](Decision-Register) and route to Chris.
+- **Security/privacy/storage or provider choice:** stop implementation; route to Codex/Conduit/Chris under the relevant issue.
+- **Release/publish ambiguity:** treat as not ready; require current-head evidence and Codex’s recorded release/publication authority.

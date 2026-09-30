@@ -1,68 +1,72 @@
-# Infinity Enterprises Site Wiki
+# Infinity Enterprises Engineering Wiki
 
-Welcome. This wiki explains how the Infinity Enterprises website is built, reviewed and published. It is a guide for contributors and records the current state of work in the repository. The repository files are the source of truth, and this wiki links to them for every rule.
+> **Purpose:** the operating record for the Infinity Enterprises source mirror: current work routing, delivery evidence, release readiness, risks, decisions, and durable project history.
 
-## What the site is
-
-**The September Issue** is a cinematic editorial publication from Infinity Enterprises covering web design, e-commerce and lifestyle. The site is live at https://infinity-enterprises.infinity-ent-8507.chatgpt.site/.
-
-The site runs as a Worker on ChatGPT Sites. Its pages, styles, scripts, editorial catalogs and illustrations live in `src/`, and `build.mjs` produces the Worker at `dist/server/index.js`. This GitHub repository is a source mirror. A GitHub commit does not publish the live site.
+The public publication is [Infinity Enterprises](https://infinity-enterprises.infinity-ent-8507.chatgpt.site/). The site is a Cloudflare-compatible Worker built for ChatGPT Sites. Its source lives in the [Infinity site repository](https://github.com/threshi-art/infinity-enterprises-site); a GitHub merge is **not** a live Sites publication.
 
 ## Start here
 
-| Page | Purpose |
-|------|---------|
-| [Status Dashboard](Status-Dashboard) | Snapshot of open PRs, issues and checks at the last refresh |
-| [Team Roles](Team-Roles) | Contributors and their lanes; assigning work |
-| [Open Decisions](Open-Decisions) | Decisions waiting on Chris |
-| [Quality and Evidence](Quality-and-Evidence) | CI checks, accessibility baseline, review rules |
-| [Parking Lot](Parking-Lot) | Ideas that are not yet an issue or PR |
-| [Resources](Resources) | Links to repository guides and standards |
-| [Design System](Design-System) | SOVRANO v1 design decisions |
-| [How We Work](How-We-Work) | Branches, issues, pull requests and checks |
-| [Redesign Plan](Redesign-Plan) | SOVRANO v1 build tracker and status |
-| [Ownership](Ownership) | Roles and who owns each issue |
-| [Release Process](Release-Process) | How changes reach `main` and the live site |
+| Page | Use it for |
+| --- | --- |
+| [Status Dashboard](Status-Dashboard) | Timestamped GitHub reconciliation: branches, PRs, issues, checks, and release blockers |
+| [Control Tower](Control-Tower) | Workstream-level priorities, gates, and delivery lanes |
+| [Team Roles](Team-Roles) | Authority, responsibility, accountability, and contribution roles |
+| [Workstream Ownership](Workstream-Ownership) | Snapshot-bounded workstream routing and dependencies |
+| [Project Master Phasing Plan](Project-Master-Phasing-Plan) | Gate-based program sequencing; no invented percentage complete |
+| [Integrated Milestone Schedule](Integrated-Milestone-Schedule) | Release, quality, publication, and evidence milestones |
+| [Detailed Action Plan](Detailed-Action-Plan) | Every open issue and PR in the stated snapshot mapped to a next action and exit condition |
+| [Release and Production Readiness](Release-and-Production-Readiness) | The path from focused `studio` work to `main` and then a separately verified Sites publication |
 
-## The publication flow
+## Engineering and design controls
 
-```mermaid
-graph TB
-    A[Chris suggests a change] --> B[Issue is written with scope and acceptance criteria]
-    B --> C[Owner label applied]
-    C --> D[Work lands on studio through a PR]
-    D --> E[Non-author agent reviews at exact head]
-    E --> F{Review passes?}
-    F -->|No| D
-    F -->|Yes| G[Codex carries release PR to main]
-    G --> H[Codex or Cursor reviews and merges]
-    H --> I[Codex publishes live Site]
-    I --> J[Codex syncs OneDrive]
-    J --> K[Mirror update recorded in site-source.json]
-```
+| Page | Use it for |
+| --- | --- |
+| [Design System](Design-System) | Project-instruction IA target, current-source alignment gap, visual guardrails, and historical SOVRANO boundary |
+| [Quality and Evidence](Quality-and-Evidence) | Current CI, test, accessibility, visual-review, security/data, and evidence rules |
+| [Regression and QA Plan](Regression-and-QA-Plan) | Risk-based checks to activate for an integrated release candidate |
+| [Automation and Operations Register](Automation-and-Operations-Register) | What verified workflows/helpers do and their safe operating boundaries |
+| [Risk Register](Risk-Register) | Current delivery, security, privacy, performance, and release risks |
+| [Decision Register](Decision-Register) | Standing project instructions, operating constraints pending ratification, and unresolved decisions |
 
-## Operating surfaces
+## Governance and continuity
 
-| Surface | What it shows |
-|---------|---------------|
-| [Issues + labels](https://github.com/threshi-art/infinity-enterprises-site/issues) | The assignment board |
-| Saved label searches | [status:in-progress](https://github.com/threshi-art/infinity-enterprises-site/issues?q=is%3Aopen+label%3A%22status%3Ain-progress%22), [status:needs-review](https://github.com/threshi-art/infinity-enterprises-site/issues?q=is%3Aopen+label%3A%22status%3Aneeds-review%22) |
-| [Pull requests](https://github.com/threshi-art/infinity-enterprises-site/pulls) | Code review and merge queue |
-| [Actions](https://github.com/threshi-art/infinity-enterprises-site/actions) | Build and Accessibility and Performance checks |
-| [site-source.json](https://github.com/threshi-art/infinity-enterprises-site/blob/studio/site-source.json) | Recorded live version |
+| Page | Use it for |
+| --- | --- |
+| [Change Log and Records](Change-Log-and-Records) | Problem report → change request → change notice traceability convention |
+| [Historical Evidence and Releases](Historical-Evidence-and-Releases) | Historical snapshots, completed release evidence, and superseded plans |
+| [Wiki Audit and Migration Map](Wiki-Audit-and-Migration-Map) | Classification of every predecessor page and where its durable content moved |
+| [Wiki and Dashboard Maintenance](Wiki-and-Dashboard-Maintenance) | Manual refresh ownership, freshness labels, and navigation checks |
+| [Future Watchtower](Future-Watchtower) | Proposed, not yet enabled, safe reconciliation automation |
+| [Parking Lot](Parking-Lot) | Optional ideas not yet ready for a GitHub issue |
+| [Resources](Resources) | Repository documentation, issue/PR templates, and external standards |
+
+## Project-instruction public information architecture target
+
+The current project instruction defines the **target** public magazine map as ten sections:
+
+1. The Daily Desk
+2. Culture
+3. MOTOR
+4. Food
+5. The Practice
+6. Music
+7. The Academic Journal
+8. Tech Lounge
+9. In Development
+10. About
+
+`Agentic@Enigmas` is the Daily Desk opinion room. The Ether Room, FORM, MOTOR gallery, original essays, project ledger, learning paths, and foundation concepts remain in the source as content, projects, or subsections—not additional top-level public departments.
+
+### Current source alignment gap
+
+At the 2026-09-29 21:50 PT source review, `src/departments.mjs` still supplies fourteen navigation entries and `build.mjs` renders them into the main navigation and home index. The ten-section map is therefore a **project-instruction target**, not a statement that the current source or published site is already aligned. A navigation release claim remains blocked until an approved migration supplies route/menu and accessibility evidence.
 
 ## Evidence boundary
 
-What counts as proof and what does not:
+- Linked GitHub issues, pull requests, checks, and repository files are the primary evidence for source work.
+- **Green automation is evidence, not authorization** to merge, close, or publish.
+- A `main` merge is not a ChatGPT Sites publication. The recorded Sites version and source provenance must be independently reconciled after publication.
+- No credentials, visitor data, restricted local-operation detail, private communications, or unpublished material belong in this Wiki.
+- Dynamic facts are labeled with a timestamp and snapshot source. Historical pages do not compete with the current [Status Dashboard](Status-Dashboard).
 
-- A GitHub commit is not a live deployment. The live version is whatever `site-source.json` records after Codex publishes.
-- CI green is not visual approval. A green check proves the code builds, not that the design is right.
-- No credentials, emails, personal details or private material in the wiki.
-
-## License
-
-All rights reserved. Copyright (c) 2026 Infinity Enterprises. The code is published for reference only and is not open source. No one may copy, modify, distribute or republish any part of it without prior written permission from Infinity Enterprises (from [LICENSE](https://github.com/threshi-art/infinity-enterprises-site/blob/studio/LICENSE)).
-
----
-
-_Last checked against studio at fcb7a33 on 2026-09-28 01:11 PT_
+_Last structural refresh: 2026-09-29 PT. Current operational facts are in the timestamped Status Dashboard._

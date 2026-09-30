@@ -1,0 +1,54 @@
+# Change Log and Records
+
+> **Purpose:** provide a common, evidence-first change lifecycle across human and multi-agent contributors without replacing GitHub’s issue and pull-request records.
+
+## Lifecycle
+
+```mermaid
+flowchart LR
+    A[Problem Report: observed defect or need] --> B[Triaged issue and scope]
+    B --> C[Change Request: Ready implementation contract]
+    C --> D[Focused PR and evidence]
+    D --> E[Review / integration / release decision]
+    E --> F[Change Notice: completed or deferred disposition]
+    E --> G[Problem Report reopened if evidence fails]
+```
+
+## Record types
+
+| Record | Where it lives | Required content | State transition |
+| --- | --- | --- | --- |
+| **Problem Report (PR)** | GitHub issue using the applicable issue template | Problem/need, known or unknown root cause, objective evidence, proposed correction, acceptance criteria, owner | Triaged when scope/owner/dependencies are explicit |
+| **Change Request (CR)** | Issue Ready-card comment, or a tightly linked child issue | Exact files, interface/contract, dependencies, preservation rules, tests/evidence, reviewer, target branch | Ready only after parent/authority posts the complete contract |
+| **Change Package** | Focused pull request | Actual corrective action, exact head, tests/checks, visual evidence, limitations, requested review | Reviewable at exact current head |
+| **Change Notice (CN)** | Issue/PR comment plus historical release record when material | Final disposition: merged, published, deferred, rejected, or superseded; evidence links; authority; remaining limitations | Closed only when the stated acceptance/production condition is met |
+
+## Naming convention
+
+Use the GitHub issue number as the durable key. For example:
+
+- **PR-88** — reported need for opt-in room ambience controller.
+- **CR-88** — parent-owner Ready card containing final room IDs, Ether suppression interface, test plan, and reviewer.
+- **CN-88** — merge/release/publication disposition with exact evidence; it may remain `Refs #88` while a required live check is pending.
+
+This convention is documentation and traceability; it does not alter GitHub’s pull-request abbreviation or GitHub label semantics.
+
+## Required handoff fields
+
+| Field | Why it matters |
+| --- | --- |
+| Owner and authority | Distinguishes contributor from decision/merge/publish authority |
+| Exact source boundary | Prevents overlapping edits and hidden scope growth |
+| Interface/contract | Makes parent/child implementation testable |
+| Dependencies and preservation rules | Prevents overwriting existing content/behavior |
+| Evidence plan | States commands, routes, viewports, negative cases, and limitations |
+| Reviewer and acceptance gate | Avoids generic “review needed” ambiguity |
+| Release/publication state | Prevents “implemented,” “merged,” and “live” from being conflated |
+
+## Change log table
+
+| Date | Record | State | Summary | Evidence / authority |
+| --- | --- | --- | --- | --- |
+| 2026-09-29 | WIKI-CN-001 | Proposed refresh package | Replaces stale Wiki snapshot model with controlled manual reconciliation, risk, decision, release, and automation records | Bounded factual review required before final Wiki publish |
+
+Update this table only for material governance/release/Wiki-control changes. Routine issue activity stays in GitHub.

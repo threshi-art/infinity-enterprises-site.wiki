@@ -1,114 +1,46 @@
 # Quality and Evidence
 
-This page describes the required checks, the accessibility baseline, the review rules, and what counts as objective evidence.
+> **Rule:** evidence describes what was observed at a stated revision. It never expands authority, turns a report into acceptance, or converts a source merge into a live publication.
 
-## CI checks
+## Current automated checks
 
-Two workflows run on every push to `studio` and every pull request to `main` or `studio`. Both are in [.github/workflows/](https://github.com/threshi-art/infinity-enterprises-site/tree/studio/.github/workflows).
+| Check | What current source shows | Trigger / enforcement | What it proves | What it does not prove |
+| --- | --- | --- | --- | --- |
+| **CI / Build** | `npm ci`, `npm run build`, `npm test`, non-empty `dist/server/index.js`, and a guard against tracked `dist/` or `.env` files | Push to `main` and `studio`; PRs targeting either; manual dispatch. A workflow result is not itself a technical merge block while branch-protection state is unconfigured. | Clean dependency install/build, Node test-suite result, and repository-output hygiene at that head | Visual correctness, full test coverage, human acceptance, source publication |
+| **Repository test suite** | Node tests for feeds, feed integration, page views, smoke, suspect-day analysis, and Ukraine map | Executed in CI and may be run locally for focused/negative evidence | The executed assertions at the named head | Coverage of every route, visual behavior, privacy/security threat, or release condition |
+| **A11y gate** | Builds, installs Playwright Chromium, runs `tools/a11y-gate.mjs`, uploads JSON/Markdown reports | Push/PR to `main` and `studio`; `continue-on-error: true` | Route/viewport accessibility/performance observations in the artifact | A blocking merge gate or human visual/UX acceptance |
+| **Visual review** | Screenshot helper exists for selected routes at 1440 and 390 px | Manual/issue-level | What the captures show at named viewport/head | Cross-browser or real-device coverage beyond stated evidence |
 
-### Build (CI)
+## A11y gate coverage and limitations
 
-From [.github/workflows/ci.yml](https://github.com/threshi-art/infinity-enterprises-site/blob/studio/.github/workflows/ci.yml):
+The current gate enumerates public routes, runs at **1440×900** and **390×844**, collects axe findings, estimates transferred bytes against a 1 MB budget, measures layout shift, observes reduced-motion behavior, and emits reports. It is report-only in GitHub Actions.
 
-- Checks out the code
-- Sets up Node.js LTS with npm cache
-- Runs `npm ci` (clean install)
-- Runs `npm run build` (generates `dist/server/index.js`)
-- Runs `npm test`
-- Verifies `dist/server/index.js` exists and is not empty
-- Fails if `dist/` or `.env` files are tracked in git (see AGENTS.md)
+Any dashboard claim about current violation counts, page weight, or visual quality requires a dated artifact link or an exact local run record. Historical reports must be labelled historical.
 
-The only package scripts are `build` (`node build.mjs`) and `db:generate` (`drizzle-kit generate`).
+## Required evidence by change type
 
-### Accessibility and Performance (A11y gate, report-only)
+| Change type | Minimum evidence |
+| --- | --- |
+| Source-only logic | Exact head SHA; `npm ci`; `npm run build`; relevant `npm test`/focused test command; expected and negative/failure behavior where meaningful |
+| Visual/CSS/UI | All source-only evidence plus affected desktop and phone screenshots/measurements; keyboard/focus and reduced-motion checks where interactive |
+| Data/feed/integration | Contract/source approval; privacy/license boundary; empty/error behavior; no claim of live data without verified provider evidence |
+| Existing or new user data path | Named retention/deletion and access owner; consent/verification lifecycle; abuse/rate-limit tests; authorization/threat review; candidate-head evidence. Current source paths include `/api/subscribe` and `/api/contact`; this is source evidence, not a live-publication claim. |
+| Security/auth | Threat/boundary statement; fail-closed/error evidence; focused review; no sensitive artifacts in public records |
+| Release | Candidate SHA; included issues/PRs; current-head checks; independent review; branch-control/ruleset state; named merge authority; known limitations |
+| Publication | Sites version, resolvable source provenance, timestamp, public verification scope, and named publishing authority |
 
-From [.github/workflows/a11y.yml](https://github.com/threshi-art/infinity-enterprises-site/blob/studio/.github/workflows/a11y.yml):
+## Review rules
 
-- Checks out the code
-- Sets up Node.js LTS with npm cache
-- Runs `npm ci` and `npm run build`
-- Installs Playwright Chromium
-- Runs `node tools/a11y-gate.mjs`
-- Uploads `a11y-report.json` and `a11y-report.md` as artifacts
-- The check is `continue-on-error: true`, so it reports but does not block merges
+1. Review applies to an **exact current head**. A subsequent push requires recheck.
+2. The reviewer is non-author and the review records blockers, major findings, deferred minor findings, and scope.
+3. The PR body links the issue, restates the problem, records corrective action actually taken, cites objective evidence, and states the next reviewer/authority action.
+4. Use `Closes #N` only when every acceptance criterion is met; otherwise use `Refs #N` and state the pending condition.
+5. Never state a passing test, device check, publishing action, or production result that was not performed.
 
-The gate tests 47 routes at two viewports (1440x900 and 390x844) using Playwright and axe-core. It measures accessibility violations, page weight, CLS, and contrast over images and gradients.
+## Known quality-control gaps
 
-## Accessibility baseline
-
-From [docs/a11y/BASELINE.md](https://github.com/threshi-art/infinity-enterprises-site/blob/studio/docs/a11y/BASELINE.md), recorded at commit 878861fd3b4b0bf2ede17fcafad3da852f8e0838 on 2026-09-28:
-
-**Before fixes:** 220 serious color-contrast violations at commit 00c8b74.  
-**After fixes:** 0 serious violations.
-
-### Current state
-
-- **Routes tested:** 47
-- **Viewports:** 1440x900, 390x844
-- **Critical violations:** 0
-- **Serious violations:** 0
-- **Moderate violations:** 0
-- **Minor violations:** 0
-- **Maximum CLS:** 0.000 across all routes and viewports
-- **Reduced motion compliance:** No animations continued running with `prefers-reduced-motion: reduce` enabled
-
-### Pages over 1 MB budget
-
-Nine routes exceed the 1 MB transferred budget on first load with sound off:
-
-- `/` at 1440x900: 1278 KB
-- `/development` at both viewports: 1091 KB
-- `/development/atlas` at both viewports: 1479 KB
-- `/enigmas` at 1440x900: 1086 KB
-- `/ether` at both viewports: 1080 KB
-- `/form` at both viewports: 1267 KB
-- `/foundation` at both viewports: 1001 KB
-- `/issues` at both viewports: 1269 KB (1440x900) and 1123 KB (390x844)
-
-### Measured contrast over images
-
-The gate automatically measures text over images, gradients, and overlapping backgrounds. 432 pass, 9 fail, 72 could not measure.
-
-**Failures** (9 total):
-
-- 4 on `/ether` [1440x900]: "Play this movement ↗" buttons over scene backgrounds (contrast ratio 1.09–1.1 vs threshold 4.5)
-- 2 on `/food` [390x844]: hub meta and "Explore the departments ↓" link (contrast ratio 1.16–3.44 vs threshold 4.5)
-- 1 on `/motor` [390x844]: feature copy text (contrast ratio 1.35 vs threshold 4.5)
-- 2 on `/music` [390x844]: hub meta and "Enter the Ether Room ↗" link (contrast ratio 1.16–3.47 vs threshold 4.5)
-
-These are tracked for future fixes.
-
-## WCAG AA floor
-
-WCAG 2.2 AA is the minimum for every page and every room. In practice:
-
-- **Contrast:** Every text and background pair passes AA, including text over covers and textures. AA requires 4.5:1 for normal text and 3.0:1 for large text (≥24px or ≥18.66px @ 700+).
-- **Focus states:** A visible focus ring everywhere, a skip link, and a keyboard path through the menu, a room and an article.
-- **Alt text:** Meaningful images carry alt text. Color is never the only signal.
-- **Reduced motion:** `prefers-reduced-motion` removes movement, and doors (transitions) become a short cross-fade or nothing.
-- **Sound:** Nothing plays until the visitor turns sound on.
-
-## Review rule
-
-From [AGENTS.md](https://github.com/threshi-art/infinity-enterprises-site/blob/studio/AGENTS.md):
-
-- A PR may be merged into `studio` only when every required check is green on the exact head commit, and the latest non-author review covers that exact commit with no open blocker or major findings.
-- If the review has any, the author fixes them on the same branch and the reviewer re-checks at the new head. A new push means a new review is needed.
-- After the merge conditions are met, the author's cloud agent merges into `studio` with a normal merge commit (no squash on `studio`, so release slices keep their history).
-- The merge comment links the review comment it relied on and names the head commit that was built.
-- Minor findings may be deferred when the merge comment lists them.
-- Puck is the default reviewer. Forge reviews Ember's and Conduit's code PRs and all art PRs.
-
-## What counts as objective evidence
-
-From the issue and PR templates:
-
-- Exact head SHA
-- CI build results with run links
-- Pages and viewports checked
-- Screenshots at stated widths (typically 1440px and 390px)
-- Console output or measurements
-- Note on what each item proves
-- Remove passwords and visitor data before attaching
-
-Evidence must be at the exact head commit. Never describe a check you did not run as passing.
+- CI runs `npm test`, but a green test suite does not establish complete route, visual, privacy/security, or release coverage.
+- Branch-protection API endpoints for `main` and `studio` were not configured at the 2026-09-29 21:50 PT check. Treat checks and review as manual repository gates until current ruleset/protection evidence shows technical enforcement.
+- The A11y workflow is report-only and cannot serve as the sole merge gate.
+- A historical baseline should never be presented as current without a current artifact.
+- The live Sites source record is unresolved at the latest reconciliation snapshot. See [Risk Register](Risk-Register).

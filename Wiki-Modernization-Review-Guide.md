@@ -1,0 +1,50 @@
+# Wiki Modernization Review Guide
+
+> **Review baseline:** 2026-09-29 21:50 PT manual GitHub/repository reconciliation. This page is the review companion for the published Wiki modernization package; it does not replace repository or GitHub source-of-truth records.
+
+## Scope completed
+
+The work changes **GitHub Wiki pages only**. It does not change application source, Worker behavior, Actions configuration, deployment settings, stored user data, or ChatGPT Sites publication state.
+
+The package modernizes all predecessor Wiki pages, adds program-control pages, and preserves stable predecessor links. Historical material remains recoverable through ordinary Wiki Git history; historic claims are reclassified rather than silently presented as current.
+
+## Recommended review path
+
+1. Begin with [Home](Home), [Status Dashboard](Status-Dashboard), and [Control Tower](Control-Tower).
+2. Verify the distinction between the ten-section **project-instruction target** and the current fourteen-entry source navigation in [Design System](Design-System), [Decision Register](Decision-Register), and [Detailed Action Plan](Detailed-Action-Plan).
+3. Review release, evidence, and operational safeguards in [Quality and Evidence](Quality-and-Evidence), [Release and Production Readiness](Release-and-Production-Readiness), [Automation and Operations Register](Automation-and-Operations-Register), and [Risk Register](Risk-Register).
+4. Confirm every open work item is routed in [Detailed Action Plan](Detailed-Action-Plan) and the work lanes are snapshot-bounded in [Workstream Ownership](Workstream-Ownership).
+5. Compare predecessor coverage with [Wiki Audit and Migration Map](Wiki-Audit-and-Migration-Map).
+
+## Independent factual review passes
+
+Three read-only, bounded review passes examined the complete draft:
+
+| Review domain | Material corrections incorporated |
+| --- | --- |
+| Release, automation, and source controls | CI now correctly records `npm test`; manual branch-control state is explicit; PR handoff-label defects are blocking; existing user-data source paths are release-gated; Watchtower review-evidence rules are fail-closed. |
+| Information architecture and governance | Ten sections are correctly presented as a project-instruction target rather than unsupported owner attribution; decision records distinguish standing instruction, operating constraints, and formal decisions; release authority is singular and clear. |
+| Navigation, completeness, and privacy | All 30 Wiki pages resolve internally; predecessor pages are mapped; local-operation detail is removed; volatile ownership is timestamp-bounded; 74 issues and 6 PRs are fully mapped at the stated snapshot. |
+
+## Validation record
+
+| Check | Result |
+| --- | --- |
+| Markdown files | 30 pages |
+| Internal Wiki links | 0 unresolved targets |
+| Open issues routed at snapshot | 74 of 74 |
+| Open pull requests routed at snapshot | 6 of 6 |
+| Markdown hygiene / diff check | Passed |
+| Credentials, local paths, hosting IDs, and restricted machine detail scan | No findings |
+| Future Watchtower | Clearly proposed only; no trigger or automation was enabled |
+
+## How to provide a bounded review
+
+Please identify the page/section, the verifiable source basis, the severity, and the exact concise correction. Do not treat a green workflow, a GitHub merge, or a historical record as proof of live Sites publication. Route genuine product/editorial choices to Chris and unresolved source/release authority matters to the named owner in the linked issue.
+
+## Remaining intentional limits
+
+- The Wiki records a manual snapshot; dynamic GitHub facts can change after its timestamp.
+- The current source still has a fourteen-entry department navigation; the ten-section map is not claimed as implemented.
+- The Sites source/provenance record remains unresolved.
+- Watchtower is a specification only and has not been built or enabled.

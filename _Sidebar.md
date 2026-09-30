@@ -1,27 +1,50 @@
-**Infinity Enterprises site**
+**Infinity Enterprises Engineering Wiki**
 
 - [Home](Home)
 - [Status Dashboard](Status-Dashboard)
+- [Control Tower](Control-Tower)
+- [Detailed Action Plan](Detailed-Action-Plan)
+
+**Governance and delivery**
+
 - [Team Roles](Team-Roles)
-- [Open Decisions](Open-Decisions)
+- [Workstream Ownership](Workstream-Ownership)
+- [Project Master Phasing Plan](Project-Master-Phasing-Plan)
+- [Integrated Milestone Schedule](Integrated-Milestone-Schedule)
+- [Decision Register](Decision-Register)
+- [Change Log and Records](Change-Log-and-Records)
+
+**Engineering controls**
+
+- [Design System](Design-System)
 - [Quality and Evidence](Quality-and-Evidence)
+- [Regression and QA Plan](Regression-and-QA-Plan)
+- [Automation and Operations Register](Automation-and-Operations-Register)
+- [Risk Register](Risk-Register)
+- [Release and Production Readiness](Release-and-Production-Readiness)
+
+**Continuity**
+
+- [Historical Evidence and Releases](Historical-Evidence-and-Releases)
+- [Wiki Audit and Migration Map](Wiki-Audit-and-Migration-Map)
+- [Wiki Modernization Review Guide](Wiki-Modernization-Review-Guide)
+- [Wiki and Dashboard Maintenance](Wiki-and-Dashboard-Maintenance)
+- [Future Watchtower](Future-Watchtower)
 - [Parking Lot](Parking-Lot)
 - [Resources](Resources)
 
-**Redesign**
-
-- [Design System](Design-System)
-- [Redesign Plan](Redesign-Plan)
-
-**Process**
+**Stable predecessor links**
 
 - [How We Work](How-We-Work)
 - [Ownership](Ownership)
+- [Open Decisions](Open-Decisions)
 - [Release Process](Release-Process)
+- [Redesign Plan — Historical](Redesign-Plan)
 
-**Repository**
+**Repository and public surfaces**
 
-- [AGENTS.md](https://github.com/threshi-art/infinity-enterprises-site/blob/studio/AGENTS.md)
-- [Redesign tracker #29](https://github.com/threshi-art/infinity-enterprises-site/issues/29)
+- [Repository](https://github.com/threshi-art/infinity-enterprises-site)
 - [Open issues](https://github.com/threshi-art/infinity-enterprises-site/issues)
+- [Pull requests](https://github.com/threshi-art/infinity-enterprises-site/pulls)
+- [Actions](https://github.com/threshi-art/infinity-enterprises-site/actions)
 - [Live site](https://infinity-enterprises.infinity-ent-8507.chatgpt.site/)
