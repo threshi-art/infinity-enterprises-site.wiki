@@ -15,6 +15,7 @@
 | [SAVRONO Publication Architecture](SAVRONO-Publication-Architecture) | The authoritative parent/publication/desk/product model and its implementation boundary |
 | [Status Dashboard](Status-Dashboard) | Timestamped GitHub reconciliation: branches, PRs, issues, checks, and release blockers |
 | [Control Tower](Control-Tower) | Workstream-level priorities, gates, and delivery lanes |
+| [SAVRONO Implementation Baseline](SAVRONO-Implementation-Baseline) | The serial Ready / Next / Planned queue; queue position is not source, merge, release, or publication authority |
 | [Detailed Action Plan](Detailed-Action-Plan) | The full open backlog and pull-request ledger, with architecture/workstream/state routing |
 | [Operating Rhythm](Operating-Rhythm) | Quarterly publication clock: three 30-day gates, four weekly sprints per gate, launch/sustain overlap, and decision-ready logging |
 | [Release and Production Readiness](Release-and-Production-Readiness) | The path from focused `studio` work to `main` and a separately verified Sites publication |

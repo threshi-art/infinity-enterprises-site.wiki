@@ -14,7 +14,7 @@ The package modernizes all predecessor Wiki pages, adds program-control and visu
 
 ## Recommended review path
 
-1. Begin with [Home](Home), [Status Dashboard](Status-Dashboard), [Control Tower](Control-Tower), and [Operating Rhythm](Operating-Rhythm) for the current program, evidence, and quarterly-publication control surfaces.
+1. Begin with [Home](Home), [Status Dashboard](Status-Dashboard), [Control Tower](Control-Tower), [SAVRONO Implementation Baseline](SAVRONO-Implementation-Baseline), and [Operating Rhythm](Operating-Rhythm) for the current program, evidence, queue, and quarterly-publication control surfaces.
 2. Verify the distinction between the dated [SAVRONO architecture decision](SAVRONO-Publication-Architecture), historical fixed-map claims, and the current fourteen-entry source-navigation fact in [Design System](Design-System), [Decision Register](Decision-Register), and [Detailed Action Plan](Detailed-Action-Plan).
 3. Review release, evidence, and operational safeguards in [Quality and Evidence](Quality-and-Evidence), [Release and Production Readiness](Release-and-Production-Readiness), [Automation and Operations Register](Automation-and-Operations-Register), and [Risk Register](Risk-Register).
 4. Confirm every open work item is routed in [Detailed Action Plan](Detailed-Action-Plan) and the work lanes are snapshot-bounded in [Workstream Ownership](Workstream-Ownership).
@@ -29,15 +29,15 @@ Three read-only, bounded review passes examined the complete draft:
 | --- | --- |
 | Release, automation, and source controls | CI now correctly records `npm test`; manual branch-control state is explicit; PR handoff-label defects are blocking; existing user-data source paths are release-gated; Watchtower review-evidence rules are fail-closed. |
 | Information architecture and governance | Infinity Enterprises/SAVRONO parent-publication distinction, named editorial structure, companion-product boundary, and federated visual principle are correctly presented; historical maps remain dated evidence; decision records distinguish standing safeguards, operating constraints, and formal decisions; release authority is singular and clear. |
-| Navigation, completeness, privacy, and visual orientation | Every substantive Wiki page carries the shared control-record frame and field label; predecessor pages are mapped; local-operation detail is removed; volatile ownership is timestamp-bounded; the owner-approved Wiki brand rationale and original visuals are labelled; 74 issues and 6 PRs are fully mapped at the stated snapshot. |
+| Navigation, completeness, privacy, and visual orientation | Every substantive Wiki page carries the shared control-record frame and field label; predecessor pages are mapped; local-operation detail is removed; volatile ownership is timestamp-bounded; the owner-approved Wiki brand rationale and original visuals are labelled; the current reconciliation routes 77 issues and 6 PRs, with a separate planning-only execution baseline. |
 
 ## Validation record
 
 | Check | Result |
 | --- | --- |
-| Markdown inventory | 34 framed substantive pages, one framed asset-provenance page, and two shared navigation/footer partials |
+| Markdown inventory | 37 framed substantive pages and two shared navigation/footer partials |
 | Internal Wiki links | 0 unresolved targets |
-| Open issues routed at snapshot | 74 of 74 |
+| Open issues routed at current reconciliation snapshot | 77 of 77 |
 | Open pull requests routed at snapshot | 6 of 6 |
 | Markdown hygiene / diff check | Passed |
 | Credentials, local paths, hosting IDs, and restricted machine detail scan | No findings |

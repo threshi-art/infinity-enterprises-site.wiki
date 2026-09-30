@@ -12,7 +12,7 @@
 | --- | --- | --- |
 | `main` | [`5dff235`](https://github.com/threshi-art/infinity-enterprises-site/commit/5dff23526646c63645868a5b10eb9ad6789c58da) | Current release base observed during reconciliation; recheck before any merge |
 | `studio` | [`100340e`](https://github.com/threshi-art/infinity-enterprises-site/commit/100340e1e6ed8bb785fbd9b714578c292f12915a) | Shared delivery branch observed during reconciliation; recheck before integration |
-| Open issues | **76** | Full routing ledger is in [Detailed Action Plan](Detailed-Action-Plan) |
+| Open issues | **77** | Full routing ledger is in [Detailed Action Plan](Detailed-Action-Plan); execution sequence is in [SAVRONO Implementation Baseline](SAVRONO-Implementation-Baseline) |
 | Open pull requests | **6** | #77, #97, #101, #103, #104, and #106 require their own current-head evidence; no aggregate conclusion is implied |
 | Architecture control | **D-01 recorded** | [#107 owner decision](https://github.com/threshi-art/infinity-enterprises-site/issues/107#issuecomment-5921665048) establishes Infinity Enterprises → SAVRONO and supersedes prior 10/14-map disputes |
 | Current source fact | `src/departments.mjs` still supplies a historical fourteen-entry data set | This is not the new SAVRONO architecture and does not authorize runtime migration |
@@ -29,6 +29,8 @@
 | Former fourteen-entry department model | **Current-source/history fact only** | Preserve/migrate only through approved future route/menu contract |
 | “Ten autonomous worlds” | **Superseded as count** | Retain only the federated visual-autonomy principle |
 | Lifestyle name | **Open owner decision** | Use Lifestyle as working label |
+| Seraphim architecture gate | **PASS** | #107’s direct owner-decision comment is current authority; Turris must still surface it in the #107 body index |
+| Implementation baseline | **Planning-only / in progress** | [#111](https://github.com/threshi-art/infinity-enterprises-site/issues/111) sequences Ready / Next / Planned work without source/release/publication authority |
 
 ## Pull-request control board
 
