@@ -4,6 +4,8 @@
 
 # Open Decisions
 
+> **Working name:** SAVRONO is a working name pending trademark clearance. See [Risk-Register](Risk-Register) R-16 and [Decision-Register](Decision-Register).
+
 > This predecessor page is retained for stable links. The current structured record is [Decision Register](Decision-Register).
 
 The Decision Register separates dated owner decisions, standing safeguards, unratified operating constraints, and unresolved choices. The controlling architecture is [SAVRONO Publication Architecture](SAVRONO-Publication-Architecture): **Infinity Enterprises** is the parent company and **SAVRONO** the flagship quarterly publication.

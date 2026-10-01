@@ -4,6 +4,8 @@
 
 # Historical Evidence and Releases
 
+> **Working name:** SAVRONO is a working name pending trademark clearance. See [Risk-Register](Risk-Register) R-16 and [Decision-Register](Decision-Register).
+
 This page preserves the distinction between historical evidence and current state. Use the [Status Dashboard](Status-Dashboard) for current heads, counts, checks, and active waiting conditions.
 
 ## Historical record policy

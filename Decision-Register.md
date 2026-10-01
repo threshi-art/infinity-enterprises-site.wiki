@@ -4,6 +4,8 @@
 
 # Decision Register
 
+> **Working name:** SAVRONO is a working name pending trademark clearance. See [Risk-Register](Risk-Register) R-16 and [Decision-Register](Decision-Register).
+
 > **Decision discipline:** a decision is a dated owner/authority record with a clear effect. A proposal, mock, comment, agent recommendation, project instruction, or operating constraint is not silently promoted to an owner decision.
 
 ## Confirmed owner architecture decision
@@ -13,6 +15,8 @@
 | **D-01** | **Infinity Enterprises is the parent company and operating entity. SAVRONO is its flagship quarterly publication.** SAVRONO’s authoritative public editorial structure is Cover Story; The Daily Desk (News, OSINT, Reading Room, The Practice); Lifestyle *(working label)*; MOTOR; Music; Academic Journal; Tech Lounge; In Development; and About SAVRONO. | Owner decision, [#107 comment](https://github.com/threshi-art/infinity-enterprises-site/issues/107#issuecomment-5921665048), 2026-09-30 | Supersedes the prior fixed ten-section public map and literal ten-world count. Cover Story is first-class and not a Daily Desk article. Lifestyle consolidates Culture/Food/Travel/Fashion-Design/permitted botanical visual culture. MOTOR is broad machines/motion. Documentation, issue-scope, Wiki-control, and backlog reconciliation are authorized; runtime, source-release, deployment, and Sites publication remain separately gated. |
 | **D-02** | SAVRONO Annual, SAVRONO App, Infinity Media, Infinity Labs, and Infinity Foundation are companion businesses/products under Infinity Enterprises, not SAVRONO desks. | Same owner decision | Do not use companion names as additional public editorial desks without a separate approved contract. |
 | **D-03** | The former “ten autonomous editorial worlds” concept survives only as a **federated visual principle**. | Same owner decision | Desks may have distinct visual language, pacing, and atmosphere while sharing evidence, attribution, rights, accessibility, corrections, disclosure, and reader-agency standards. |
+| **D-04** | Owner delegated day-to-day authority to Echo (deputy). Merges to `main` require a sign-off from a bot that did not launch, write, or push to the PR, quoting the full head SHA; the merge is pinned to that SHA. No force push to `main` or `studio`. Live Sites publication stays with Codex. | [#107 comment 5929408681](https://github.com/threshi-art/infinity-enterprises-site/issues/107#issuecomment-5929408681), 2026-10-01; AGENTS.md via #113 (`4608b59`) | Echo may merge clean PRs that meet these conditions. History rewrites need a separate explicit owner yes. |
+| **D-05** | Name-scrub scope: current GitHub and Wiki text only; no history rewrite; live-site byline unchanged pending an owner editorial call. | Echo under D-04, [#114 comment 5929414308](https://github.com/threshi-art/infinity-enterprises-site/issues/114#issuecomment-5929414308), 2026-10-01 | One combined edit per affected page; earlier revisions remain in page history by decision. |
 
 ## Standing project instructions and repository rules
 

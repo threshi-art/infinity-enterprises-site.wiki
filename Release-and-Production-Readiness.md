@@ -49,8 +49,8 @@ flowchart LR
 - [ ] Candidate SHA and included issue/PR list are named.
 - [ ] `studio`/`main` relation is reconciled intentionally; divergence is not ignored.
 - [ ] Build, tests, quality evidence, risks, and limitations are captured at the candidate head.
-- [ ] Branch-protection endpoint and applicable ruleset state are recorded. At the 2026-09-29 21:50 PT check, `main` and `studio` branch-protection endpoints were not configured; treat checks and review as manual AGENTS.md gates until technical enforcement is verified.
-- [ ] Codex records final release acceptance; Cursor or Codex may execute the authorized `main` merge.
+- [ ] Branch-protection and applicable ruleset state are recorded. Both `main` and `studio` are protected under the `protect-main` and `protect-studio` rulesets, which require a pull request and block force pushes and deletions. The `protect-main` ruleset requires the Build status check. Approval count remains 0 by design; review is enforced by manual rule and auditable evidence.
+- [ ] Final release acceptance is recorded; Echo may merge to `main` when CI passes, an exact-head review is current, no unresolved review comments exist, no conflicts remain, and no open architecture, security, privacy, rights, or owner-decision issue blocks the work. The exact-head sign-off must come from a bot that did not launch, write, or push to the PR, and must quote the full 40-character head SHA. The merge is pinned to that SHA. Codex and Cursor may still merge where assigned.
 - [ ] The release note distinguishes included work from work merely present on `studio`.
 
 ### 4. ChatGPT Sites publication
@@ -63,7 +63,9 @@ flowchart LR
 
 ## Current readiness constraints
 
-At the 2026-09-29 21:50 PT reconciliation, `studio` was 81 commits ahead and 1 behind `main`, so GitHub reported it as diverged. The record for Sites version 28 referenced `c520fc…`, which GitHub could not resolve in this repository. These are release-traceability conditions to fix, not reasons to treat a current PR as rejected.
+At the 2026-10-01 reconciliation, `studio` was 81 commits ahead and 2 behind `main`, so GitHub reported it as diverged. The record for Sites version 28 referenced `c520fc…`, which GitHub could not resolve in this repository. The live Sites version was v29 as of 2026-09-29 per issue #21, while `site-source.json` on `main` still records v28. These are release-traceability conditions to fix, not reasons to treat a current PR as rejected.
+
+After a squash merge to `main`, bring `studio` up to date by merging `main` into `studio` through a normal pull request (no force push), and compare by content, not commit SHA.
 
 ## Authority table
 
@@ -72,9 +74,9 @@ At the 2026-09-29 21:50 PT reconciliation, `studio` was 81 commits ahead and 1 b
 | Open/prepare scoped `studio` PR | Assigned contributor / Forge under issue contract |
 | Independent review finding | Non-author reviewer |
 | `studio` integration administration | Shared workflow per repository guidance; Forge coordinates branch health |
-| Final release acceptance | Codex |
-| Authorized merge to `main` | Cursor or Codex, after Codex acceptance is recorded |
-| ChatGPT Sites publication | Codex under Chris’s owner direction |
+| Final release acceptance | Principal architect (Codex) |
+| Authorized merge to `main` | Echo (deputy solutions architect) may merge when CI passes, an exact-head review is current, no unresolved review comments exist, no conflicts remain, and no open architecture, security, privacy, rights, or owner-decision issue blocks the work. The exact-head sign-off must come from a bot that did not launch, write, or push to the PR, and must quote the full 40-character head SHA. The merge is pinned to that SHA. Codex and Cursor may still merge where assigned. |
+| ChatGPT Sites publication | Principal architect (Codex) under Chris's owner direction |
 | Owner product/editorial decisions | Chris |
 
 ## Production incident / rollback rule

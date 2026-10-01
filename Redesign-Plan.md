@@ -4,6 +4,8 @@
 
 # Redesign Plan — Historical Reference
 
+> **Working name:** SAVRONO is a working name pending trademark clearance. See [Risk-Register](Risk-Register) R-16 and [Decision-Register](Decision-Register).
+
 > **Status: historical/reference-only.** The original SOVRANO v1 redesign tracker and room-plan framing are retained in Git history and repository design materials. They are not current public-navigation authority.
 
 ## What remains useful

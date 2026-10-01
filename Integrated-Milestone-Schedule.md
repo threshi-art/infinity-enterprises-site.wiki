@@ -4,6 +4,8 @@
 
 # Integrated Milestone Schedule
 
+> **Working name:** SAVRONO is a working name pending trademark clearance. See [Risk-Register](Risk-Register) R-16 and [Decision-Register](Decision-Register).
+
 > Milestones are evidence gates, not calendar forecasts. “Done” means the recorded evidence exists at the current intended revision and the named authority has completed its role.
 
 ## Milestone board
@@ -16,7 +18,7 @@
 | M3 | Page-family and desk-contract baseline | Forge / Codex / Chris / Ember | M0, selected design decisions | Named architecture placement, interface, preservation rules, asset constraints, approval record | **Open** — historical SOVRANO material is useful reference, not implementation approval |
 | M4 | Ready-card conversion for specialist slices | Parent owners / Manus | M0–M3 dependencies where relevant | Exact files, interface, dependencies, preservation rules, tests, reviewer | **Partially blocked** — #81–#94 require parent contracts |
 | M5 | Integrated `studio` release candidate | Forge / Codex | M1–M4 scoped inclusion selection | Candidate SHA, included issues, clean build/test, QA evidence, limitations | **Not started as a single candidate** |
-| M6 | Authorized `main` release | Codex / Cursor | M5 | Current-head review, required checks, merge record, release notes | **Awaiting focused review/integration** — see [Status Dashboard](Status-Dashboard) |
+| M6 | Authorized `main` release | Principal architect (Codex); Echo (deputy solutions architect) may merge under the exact-head separation-of-duties rule; Codex and Cursor may still merge where assigned | M5 | Current-head review, required checks, merge record, release notes | **Awaiting focused review/integration** — see [Status Dashboard](Status-Dashboard) |
 | M7 | ChatGPT Sites publication | Codex | M6 and separate owner/release direction | Sites version, publication evidence, public check | **Separate action; not implied by M6** |
 | M8 | Post-publication reconciliation | Codex / Forge | M7 | Resolvable source record, dashboard refresh, change notice | **Open** |
 

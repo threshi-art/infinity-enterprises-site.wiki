@@ -4,6 +4,8 @@
 
 # SAVRONO — Editorial Charter
 
+> **Working name:** SAVRONO is a working name pending trademark clearance. See [Risk-Register](Risk-Register) R-16 and [Decision-Register](Decision-Register).
+
 > **Parent and publication:** Infinity Enterprises is the parent company and operating entity. SAVRONO is its flagship quarterly publication. This charter applies the owner architecture decision recorded on [#107](https://github.com/threshi-art/infinity-enterprises-site/issues/107#issuecomment-5921665048); it does not create a route, staff relationship, product, or public release.
 
 ![Original conceptual charter image: a listening room with a turntable, open notebook, reflected automotive form, and a world map in soft light](assets/infinity-editorial-charter-hero.jpg)

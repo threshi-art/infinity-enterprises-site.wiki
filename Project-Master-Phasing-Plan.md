@@ -4,6 +4,8 @@
 
 # Project Master Phasing Plan
 
+> **Working name:** SAVRONO is a working name pending trademark clearance. See [Risk-Register](Risk-Register) R-16 and [Decision-Register](Decision-Register).
+
 > This plan is a **gate model**, not a date promise and not a percentage-complete claim. Current inventory belongs to the [Status Dashboard](Status-Dashboard); completed and superseded evidence belongs in [Historical Evidence and Releases](Historical-Evidence-and-Releases).
 
 > **Clock boundary:** this is the engineering/source-release lifecycle. The [Operating Rhythm](Operating-Rhythm) supplies the separate SAVRONO quarterly editorial-production clock; a completed publication gate never bypasses an engineering, source-release, or Sites-publication gate.

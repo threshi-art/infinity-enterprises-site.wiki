@@ -4,6 +4,8 @@
 
 # Operating Rhythm — SAVRONO quarterly issues, gates, and sprints
 
+> **Working name:** SAVRONO is a working name pending trademark clearance. See [Risk-Register](Risk-Register) R-16 and [Decision-Register](Decision-Register).
+
 > **Owner direction captured 2026-09-30:** Infinity Enterprises does not automate taste. It automates the machinery surrounding taste. The fleet researches, organizes, prepares, assembles, tests, publishes, monitors, and learns. **The Publisher chooses what SAVRONO is.**
 
 ![Quarterly issue rhythm: three 30-day production gates leading to launch, followed by three sustaining months that overlap the next issue’s production](assets/quarterly-issue-rhythm.png)

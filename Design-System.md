@@ -4,6 +4,8 @@
 
 # Design System and Information Architecture
 
+> **Working name:** SAVRONO is a working name pending trademark clearance. See [Risk-Register](Risk-Register) R-16 and [Decision-Register](Decision-Register).
+
 ## Authority boundary
 
 The controlling architecture is [SAVRONO Publication Architecture](SAVRONO-Publication-Architecture), recorded by the owner on [#107](https://github.com/threshi-art/infinity-enterprises-site/issues/107#issuecomment-5921665048).

@@ -44,7 +44,7 @@ Any dashboard claim about current violation counts, page weight, or visual quali
 ## Known quality-control gaps
 
 - CI runs `npm test`, but a green test suite does not establish complete route, visual, privacy/security, or release coverage.
-- Branch-protection API endpoints for `main` and `studio` were not configured at the 2026-09-29 21:50 PT check. Treat checks and review as manual repository gates until current ruleset/protection evidence shows technical enforcement.
+- Both `main` and `studio` are protected under the `protect-main` and `protect-studio` rulesets as of 2026-10-01. The `protect-main` ruleset requires a pull request, blocks force pushes and deletions, and requires the Build status check. Approval count remains 0 by design; review is enforced by manual rule and auditable evidence.
 - The A11y workflow is report-only and cannot serve as the sole merge gate.
 - A historical baseline should never be presented as current without a current artifact.
 - The live Sites source record is unresolved at the latest reconciliation snapshot. See [Risk Register](Risk-Register).

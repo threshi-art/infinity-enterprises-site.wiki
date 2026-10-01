@@ -4,6 +4,8 @@
 
 # Wiki Audit and Migration Map
 
+> **Working name:** SAVRONO is a working name pending trademark clearance. See [Risk-Register](Risk-Register) R-16 and [Decision-Register](Decision-Register).
+
 > **Audit basis:** every page in the predecessor Wiki was reviewed against the current repository source, current GitHub snapshot, and the architecture authority available at the time. The current successor authority is [SAVRONO Publication Architecture](SAVRONO-Publication-Architecture), recorded 2026-09-30; earlier target-map findings remain historical audit evidence.
 
 ## Classification legend

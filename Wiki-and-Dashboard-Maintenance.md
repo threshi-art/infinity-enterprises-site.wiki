@@ -4,6 +4,8 @@
 
 # Wiki and Dashboard Maintenance
 
+> **Working name:** SAVRONO is a working name pending trademark clearance. See [Risk-Register](Risk-Register) R-16 and [Decision-Register](Decision-Register).
+
 ## Scope and ownership
 
 This Wiki is an engineering/control surface for the Infinity source mirror. It does not modify source code, change GitHub branch protections, publish ChatGPT Sites, or create a background automation service by itself.

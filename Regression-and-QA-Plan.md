@@ -4,6 +4,8 @@
 
 # Regression and QA Plan
 
+> **Working name:** SAVRONO is a working name pending trademark clearance. See [Risk-Register](Risk-Register) R-16 and [Decision-Register](Decision-Register).
+
 > **Status: planned control.** Activate this full program only for a named, integrated release candidate. Focused checks that prove an active issue remain part of that issue.
 
 ## Activation gate

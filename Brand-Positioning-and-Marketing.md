@@ -4,6 +4,8 @@
 
 # Infinity Enterprises — Brand Positioning and Marketing Narrative
 
+> **Working name:** SAVRONO is a working name pending trademark clearance. See [Risk-Register](Risk-Register) R-16 and [Decision-Register](Decision-Register).
+
 > **Owner direction recorded 2026-09-29:** Chris approved the selected **command-tower visual** and **infinity/compass emblem** for the Infinity Engineering Wiki. This record explains the brand logic behind that selection. It authorizes the Wiki visual layer only; adoption on the public publication still requires a scoped source issue, implementation contract, and review evidence.
 
 ![Infinity command tower](assets/infinity-command-tower.jpg)

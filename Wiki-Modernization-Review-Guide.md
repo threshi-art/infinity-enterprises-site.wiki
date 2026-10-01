@@ -4,6 +4,8 @@
 
 # Wiki Modernization Review Guide
 
+> **Working name:** SAVRONO is a working name pending trademark clearance. See [Risk-Register](Risk-Register) R-16 and [Decision-Register](Decision-Register).
+
 > **Review baseline:** 2026-09-29 21:50 PT manual GitHub/repository reconciliation. This page is the review companion for the published Wiki modernization package; it does not replace repository or GitHub source-of-truth records.
 
 ## Scope completed

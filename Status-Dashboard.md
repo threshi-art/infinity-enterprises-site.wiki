@@ -4,20 +4,22 @@
 
 # Status Dashboard
 
+> **Working name:** SAVRONO is a working name pending trademark clearance. See [Risk-Register](Risk-Register) R-16 and [Decision-Register](Decision-Register).
+
 > **Manual reconciliation snapshot — 2026-09-30 PT.** This page is not a live monitor. Recheck linked GitHub records before acting on review, merge, closure, or publication.
 
 ## Executive dashboard
 
 | Signal | Snapshot | Meaning / next gate |
 | --- | --- | --- |
-| `main` | [`5dff235`](https://github.com/threshi-art/infinity-enterprises-site/commit/5dff23526646c63645868a5b10eb9ad6789c58da) | Current release base observed during reconciliation; recheck before any merge |
+| `main` | [`4608b59`](https://github.com/threshi-art/infinity-enterprises-site/commit/4608b59042427e927b2e23f495dd0305ec21b9d5) | Current release base as of 2026-10-01; recheck before any merge |
 | `studio` | [`100340e`](https://github.com/threshi-art/infinity-enterprises-site/commit/100340e1e6ed8bb785fbd9b714578c292f12915a) | Shared delivery branch observed during reconciliation; recheck before integration |
 | Open issues | **77** | Full routing ledger is in [Detailed Action Plan](Detailed-Action-Plan); execution sequence is in [SAVRONO Implementation Baseline](SAVRONO-Implementation-Baseline) |
-| Open pull requests | **6** | #77, #97, #101, #103, #104, and #106 require their own current-head evidence; no aggregate conclusion is implied |
+| Open pull requests | **5** | #77, #97, #101, #103, and #112 require their own current-head evidence; no aggregate conclusion is implied |
 | Architecture control | **D-01 recorded** | [#107 owner decision](https://github.com/threshi-art/infinity-enterprises-site/issues/107#issuecomment-5921665048) establishes Infinity Enterprises → SAVRONO and supersedes prior 10/14-map disputes |
 | Current source fact | `src/departments.mjs` still supplies a historical fourteen-entry data set | This is not the new SAVRONO architecture and does not authorize runtime migration |
 | GitHub workflows | **CI** plus report-only A11y gate active | Green checks are evidence only; named exact-head review and release authority remain required |
-| Published source record | `site-source.json` records Sites version 28 at `c520fc…` | GitHub cannot resolve that commit; [#21](https://github.com/threshi-art/infinity-enterprises-site/issues/21) remains a traceability gap |
+| Published source record | `site-source.json` on `main` records Sites version 28 at `c520fc…`; live Sites version was v29 as of 2026-09-29 per issue #21 | GitHub cannot resolve that commit; [#21](https://github.com/threshi-art/infinity-enterprises-site/issues/21) remains a traceability gap |
 
 ## Architecture reconciliation status
 
@@ -29,7 +31,7 @@
 | Former fourteen-entry department model | **Current-source/history fact only** | Preserve/migrate only through approved future route/menu contract |
 | “Ten autonomous worlds” | **Superseded as count** | Retain only the federated visual-autonomy principle |
 | Lifestyle name | **Open owner decision** | Use Lifestyle as working label |
-| Seraphim architecture gate | **PASS** | #107’s direct owner-decision comment is current authority; Turris must still surface it in the #107 body index |
+| Principal architect gate | **PASS** | #107’s direct owner-decision comment is current authority; Turris must still surface it in the #107 body index |
 | Implementation baseline | **Planning-only / in progress** | [#111](https://github.com/threshi-art/infinity-enterprises-site/issues/111) sequences Ready / Next / Planned work without source/release/publication authority |
 
 ## Pull-request control board
@@ -39,9 +41,9 @@
 | [#77](https://github.com/threshi-art/infinity-enterprises-site/pull/77) | `studio` | **Preserve and update** — valuable canonical composition and Major Feature/cover studies; historical hierarchy wording needs D-01 alignment | Codex updates/rebases the design guide and obtains fresh exact-head review; no runtime change is included |
 | [#97](https://github.com/threshi-art/infinity-enterprises-site/pull/97) | `main` | **Held** — aggregate mix includes stale department-map work plus feeds/analytics/migrations | Do not merge/publish; retain evidence and use isolated candidates such as #103 |
 | [#101](https://github.com/threshi-art/infinity-enterprises-site/pull/101) | `studio` | **Blocked for rewrite** — documentation records an older hierarchy | Codex re-keys README/product plan to D-01 after reconciled spec review, then requests new exact-head review |
-| [#103](https://github.com/threshi-art/infinity-enterprises-site/pull/103) | `main` | **Independent** — no architecture-map/migration work in scope | Puck’s exact-head release review remains a distinct gate; do not hold it on #97’s mixed scope |
-| [#104](https://github.com/threshi-art/infinity-enterprises-site/pull/104) | `studio` | **Independent hygiene** — one-line public wording correction | Verify clean exact-head evidence and route to normal reviewer/merge authority |
-| [#106](https://github.com/threshi-art/infinity-enterprises-site/pull/106) | `studio` | **Governance only** — proposed charter consultation package | Keep unratified; no architecture/runtime/release authority follows until owner approves a final charter |
+| [#103](https://github.com/threshi-art/infinity-enterprises-site/pull/103) | `main` | **Independent** — no architecture-map/migration work in scope | Authorized and awaiting merge; exact-head review current at `13f5e71` |
+| [#112](https://github.com/threshi-art/infinity-enterprises-site/pull/112) | `studio` | **Independent** — branded 404 page and favicon (#19) | Open; in review at head `f6d0863` |
+| [#113](https://github.com/threshi-art/infinity-enterprises-site/pull/113) | `main` | **Merged** — AGENTS.md merge authority and release split | Merged to `main` as `4608b59` on 2026-10-01 |
 
 ## Current release blockers and decision gates
 

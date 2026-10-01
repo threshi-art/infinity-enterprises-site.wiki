@@ -4,6 +4,8 @@
 
 # SAVRONO Implementation Baseline
 
+> **Working name:** SAVRONO is a working name pending trademark clearance. See [Risk-Register](Risk-Register) R-16 and [Decision-Register](Decision-Register).
+
 > **Status:** planning control, not implementation authority · **Parent issue:** [#111](https://github.com/threshi-art/infinity-enterprises-site/issues/111) · **Architecture:** [#107 owner decision](https://github.com/threshi-art/infinity-enterprises-site/issues/107#issuecomment-5921665048) and [SAVRONO Publication Architecture](SAVRONO-Publication-Architecture)
 
 ## Purpose

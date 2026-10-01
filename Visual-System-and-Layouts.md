@@ -4,6 +4,8 @@
 
 # Visual System and Layouts
 
+> **Working name:** SAVRONO is a working name pending trademark clearance. See [Risk-Register](Risk-Register) R-16 and [Decision-Register](Decision-Register).
+
 > **Purpose:** give the engineering Wiki an Infinity visual identity while preserving its role as an evidence-first control surface. These original assets and diagrams belong to the Wiki only; they do not change the public site or assert a product release.
 
 > **Architecture boundary:** these orientation assets support the parent/publication distinction in [SAVRONO Publication Architecture](SAVRONO-Publication-Architecture). They do not establish a public route, a fixed desk count, a page template, or a runtime implementation.

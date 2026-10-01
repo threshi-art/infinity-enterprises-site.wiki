@@ -4,6 +4,8 @@
 
 # Infinity Enterprises Engineering Wiki
 
+> **Working name:** SAVRONO is a working name pending trademark clearance. See [Risk-Register](Risk-Register) R-16 and [Decision-Register](Decision-Register).
+
 > **Purpose:** the operating record for the Infinity Enterprises source mirror: architecture, current work routing, delivery evidence, release readiness, risks, decisions, and durable project history.
 
 **Infinity Enterprises** is the parent company and operating entity. **SAVRONO** is its flagship quarterly publication. The source mirror supports a Cloudflare-compatible Worker built for ChatGPT Sites; a GitHub change is **not** a live Sites publication.

@@ -4,6 +4,8 @@
 
 # Detailed Action Plan
 
+> **Working name:** SAVRONO is a working name pending trademark clearance. See [Risk-Register](Risk-Register) R-16 and [Decision-Register](Decision-Register).
+
 > **Manual reconciliation snapshot — 2026-09-30 PT.** Every one of the **77 open GitHub issues** and **6 open pull requests** observed after creation of the planning-only implementation baseline is routed below. The linked GitHub record and newest handoff remain authoritative; this page does not grant implementation, merge, source-release, deployment, or Sites-publication authority.
 
 ## Architecture guardrail
@@ -26,7 +28,7 @@ Preserve existing SOVRANO/room/map labels, issue titles, source assets, and curr
 | Packet | Scope | Core exit evidence |
 | --- | --- | --- |
 | **GOV-01** | Decision records, issue/PR scope, Wiki, release governance, historical preservation | Dated authority, linked evidence, clean scope boundary, no competing current map |
-| **REL-01** | Candidate selection, exact-head review, branch/provenance, source release, separate Sites publication | Candidate SHA/inclusions, required checks, non-author review, Codex/Cursor release decision, separate publication record |
+| **REL-01** | Candidate selection, exact-head review, branch/provenance, source release, separate Sites publication | Candidate SHA/inclusions, required checks, non-author review, principal architect (Codex) release decision, Echo (deputy solutions architect) may merge under the exact-head separation-of-duties rule, separate publication record |
 | **FND-01** | Shared Worker, shell, accessibility, performance, images, transition primitives | Focused PR, build/test, relevant desktop/phone/keyboard/motion evidence, independent review |
 | **COV-01** | Cover Story/current issue | Selected cover/number/story contract, rights/provenance, source-release/publication gates |
 | **DSK-01** | Daily Desk: News, OSINT, Reading Room, The Practice | Named editor, source/license/status labels, current placement, no invented access/data |
@@ -43,7 +45,7 @@ Preserve existing SOVRANO/room/map labels, issue titles, source assets, and curr
 | [#111](https://github.com/threshi-art/infinity-enterprises-site/issues/111) — SAVRONO implementation baseline | GOV | Next | — | Planning-only Ready / Next / Planned control surface; it consumes #107/#60 and does not create source authority. | Turris decision-index cleanup, bounded baseline review, then parent-owner Ready cards for any source tranche. |
 | [#110](https://github.com/threshi-art/infinity-enterprises-site/issues/110) — CI accessibility/page weight | FND | Ready | — | A shared accessibility gate is IA-neutral foundation work and can be split from non-blocking page-weight reporting. | — |
 | [#109](https://github.com/threshi-art/infinity-enterprises-site/issues/109) — federated SAVRONO desk guidance | GOV | Next | — | Its body now retains federation as a visual principle and defines non-authorizing future Ready-card/outward-reference guidance. | Bounded exact-scope review; no implementation follows without a child Ready card. |
-| [#108](https://github.com/threshi-art/infinity-enterprises-site/issues/108) — SAVRONO Wiki-control reconciliation | GOV | Next | — | Seraphim’s architecture review passed; the published Wiki package is current at its reconciliation revision. | Turris completes #107’s visible decision-index cleanup, then exact-scope documentation closeout/reclassification. |
+| [#108](https://github.com/threshi-art/infinity-enterprises-site/issues/108) — SAVRONO Wiki-control reconciliation | GOV | Next | — | The principal architect’s architecture review passed; the published Wiki package is current at its reconciliation revision. | Turris completes #107’s visible decision-index cleanup, then exact-scope documentation closeout/reclassification. |
 | [#107](https://github.com/threshi-art/infinity-enterprises-site/issues/107) — decision log | GOV | Next | — | The direct Sep. 30 owner decision is controlling in a comment, but the visible body still displays the Sep. 28 unresolved-map row without its supersession. | Turris body-only index update requested in [comment 5921853676](https://github.com/threshi-art/infinity-enterprises-site/issues/107#issuecomment-5921853676). |
 | [#105](https://github.com/threshi-art/infinity-enterprises-site/issues/105) — proposed agent charter docs | GOV | Ready | — | This is documentation-only consultation and explicitly creates no active authority or runtime change. | — |
 | [#100](https://github.com/threshi-art/infinity-enterprises-site/issues/100) — Infinity Enterprises–SAVRONO product architecture | GOV | Next | — | The issue contract now uses the current parent/publication and editorial structure; the former PR head remains preserved evidence. | Rewrite only the scoped product-plan documents on a new PR #101 head and obtain independent exact-head review. |

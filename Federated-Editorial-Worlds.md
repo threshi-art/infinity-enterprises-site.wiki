@@ -4,6 +4,8 @@
 
 # Federated Editorial Worlds
 
+> **Working name:** SAVRONO is a working name pending trademark clearance. See [Risk-Register](Risk-Register) R-16 and [Decision-Register](Decision-Register).
+
 > **Architecture note — 2026-09-30:** The predecessor “ten magazines, one publisher” wording is historical. The durable principle is **federated visual autonomy**: every SAVRONO desk may be its own journey, while Infinity Enterprises supplies the publisher standards and accountability layer. See [SAVRONO Publication Architecture](SAVRONO-Publication-Architecture).
 
 ![Original conceptual charter image: a listening room with a turntable, open notebook, reflected automotive form, and a world map in soft light](assets/infinity-editorial-charter-hero.jpg)

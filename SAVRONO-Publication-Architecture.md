@@ -4,6 +4,7 @@
 
 # SAVRONO Publication Architecture
 
+n> **Working name:** SAVRONO is a working name pending trademark clearance. See [Risk-Register](Risk-Register) R-16 and [Decision-Register](Decision-Register).
 > **Authoritative owner decision — 2026-09-30.** [#107 decision record](https://github.com/threshi-art/infinity-enterprises-site/issues/107#issuecomment-5921665048) is the controlling public-safe source for this page. It supersedes the former fixed ten-section public map and the literal “ten autonomous editorial worlds” requirement.
 
 ## 1. Parent company, flagship publication, and boundary

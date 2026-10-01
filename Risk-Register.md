@@ -4,6 +4,8 @@
 
 # Risk Register
 
+> **Working name:** SAVRONO is a working name pending trademark clearance. See [Risk-Register](Risk-Register) R-16 and [Decision-Register](Decision-Register).
+
 > Ratings are decision aids, not claims of verified incident severity. Reassess against current issue/PR evidence during every release candidate review.
 
 | ID | Risk | Likelihood | Impact | Current control / owner | Trigger / mitigation evidence |
@@ -20,9 +22,10 @@
 | R-10 | Visual work regresses phone layout or keyboard/focus behavior | Medium | Medium | Forge/a11y reviewers | 1440/390 evidence, keyboard/dialog/focus checks, route-specific review |
 | R-11 | Shared GitHub identity obscures responsibility or acceptance state | High | Medium | Role matrix; explicit comment/PR attribution | Record actor, exact head, reviewer, action, and authority in text—not identity alone |
 | R-12 | Wiki becomes a competing stale source of truth | Medium | Medium | Dashboard timestamp policy; audit/migration map | Current facts only in manual snapshot dashboard; historical pages link to it and state status |
-| R-13 | Checks and review rules are treated as technically enforced while branch protection is unconfigured | Medium | High | AGENTS.md manual gates; release checklist | Record branch-protection/ruleset state at candidate head; named authority and exact-head review remain mandatory until technical enforcement is verified |
+| R-13 | Checks and review rules rely on manual discipline; branch protection enforces PR requirement and blocks force pushes but approval count remains 0 by design | Medium | Medium | AGENTS.md manual gates; release checklist; `protect-main` and `protect-studio` rulesets require PR and block force push/deletion; Build check required on `protect-main` | Record branch-protection/ruleset state at candidate head; named authority and exact-head review remain mandatory; manual separation-of-duties rule is auditable but not technically enforced by approval count |
 | R-14 | Companion business/product names become implied launches or extra editorial desks | Medium | High | D-01 architecture boundary; product/rights/release gates | Present SAVRONO Annual/App and Infinity Media/Labs/Foundation as concepts only until their own approved scopes/evidence exist |
 | R-15 | Lifestyle or botanical visual culture is presented as instruction, promotion, or an undisclosed commercial relationship | Medium | High | Editorial Charter; named editor/rights/disclosure review | Require Lifestyle working-label treatment, non-instructional/non-promotional scope, sources/rights, and relationship disclosure before publication |
+| R-16 | Publication name SAVRONO is used as settled before trademark clearance; historical SOVRANO is a near-match to a live US class 16 mark (USPTO SN 76577005) | Medium | High | Owner decision; single `PUBLICATION_NAME` config value (AGENTS.md); Puck name screen 2026-09-30 | Treat SAVRONO as a working name on all pages; no new public SOVRANO use; attorney search covering SAVRONO and SOVRANO before launch or any paid name asset |
 
 ## Escalation levels
 

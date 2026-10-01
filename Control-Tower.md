@@ -4,6 +4,8 @@
 
 # Control Tower
 
+> **Working name:** SAVRONO is a working name pending trademark clearance. See [Risk-Register](Risk-Register) R-16 and [Decision-Register](Decision-Register).
+
 > **Control purpose:** make the next safe action visible without collapsing implementation, review, release, and publication into one state.
 
 The Control Tower is a human-maintained operating view. Linked issues and pull requests remain authoritative for exact scope and acceptance criteria; the [Status Dashboard](Status-Dashboard) is the timestamped source for live GitHub counts and heads.
@@ -20,8 +22,8 @@ The controlling editorial model is **Infinity Enterprises → SAVRONO**. SAVRONO
 
 | Lane | Primary work | Accountable authority | Current gate |
 | --- | --- | --- | --- |
-| Source integrity and release | `studio` hygiene, release PR review, provenance, publication record | Codex / Cursor for final `main` acceptance; Codex for Sites publication | Keep the aggregate #97 lane held; review #103 independently at its exact head; resolve source/provenance evidence |
-| SAVRONO architecture and design | Parent/publication/desk/product contract, template references, future route/menu mapping | Chris for architecture decisions; Codex/Forge for affected delivery work; Manus for reconciliation record | Use D-01; no runtime/navigation change until a focused Ready contract exists |
+| Source integrity and release | `studio` hygiene, release PR review, provenance, publication record | Principal architect (Codex) for final `main` acceptance; Echo (deputy solutions architect) may merge under the exact-head separation-of-duties rule; principal architect (Codex) for Sites publication | Keep the aggregate #97 lane held; review #103 independently at its exact head; resolve source/provenance evidence |
+| SAVRONO architecture and design | Parent/publication/desk/product contract, template references, future route/menu mapping | Chris for architecture decisions; principal architect (Codex)/Forge for affected delivery work; Manus for reconciliation record | Use D-01; no runtime/navigation change until a focused Ready contract exists |
 | Cover Story and current issue | Quarterly centerpiece, story selection, cover/numbering, editorial picks | Chris / named editorial owner | Cover Story needs selection, rights, source, visual, and access evidence; it is not a Daily Desk article |
 | Daily Desk and research | News, OSINT, Reading Room, Practice, sourced links, contributor/editor rules | Forge / Puck / Conduit / Chris by issue | Named editor, source/rights contract, public-placement decision, and no inferred operational claims |
 | Lifestyle and cultural work | Culture, Food, Travel, Fashion/Design, permitted botanical visual culture | Chris / Forge by issue | Final Lifestyle name remains open; no competing route/brand claim or promotional botanical content |
