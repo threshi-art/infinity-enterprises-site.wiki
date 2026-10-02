@@ -31,6 +31,7 @@
 | [Design System](Design-System) | Architecture-boundary, source-preservation, visual guardrails, and future implementation controls |
 | [Brand Positioning and Marketing](Brand-Positioning-and-Marketing) | Infinity Enterprises parent-brand rationale and SAVRONO publication positioning |
 | [Visual System and Layouts](Visual-System-and-Layouts) | Original Wiki visuals, diagrams, page-frame rules, and asset provenance |
+| [Visual Direction Review Packet](SAVRONO-Visual-Direction-Review-Packet) | Single #127 review hub: all design studies, Tech Lounge desk direction, House Figure controls, asset intake, historical-reference annotation, and review handoffs; no runtime authority |
 
 ## Governance and delivery controls
 

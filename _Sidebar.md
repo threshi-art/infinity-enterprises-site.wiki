@@ -16,6 +16,7 @@
 - [Federated Editorial Worlds](Federated-Editorial-Worlds)
 - [Brand Positioning and Marketing](Brand-Positioning-and-Marketing)
 - [Visual System and Layouts](Visual-System-and-Layouts)
+- [Visual Direction Review Packet](SAVRONO-Visual-Direction-Review-Packet)
 
 **Governance and delivery**
 
