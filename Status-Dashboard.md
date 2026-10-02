@@ -43,8 +43,8 @@
 | [#101](https://github.com/threshi-art/infinity-enterprises-site/pull/101) | `studio` | **Blocked for rewrite** — documentation records an older hierarchy | Head `971be48`; HOLD pending architecture reconciliation |
 | [#104](https://github.com/threshi-art/infinity-enterprises-site/pull/104) | `studio` | Docs #53 public repo hygiene wording | Head `71efedd`; see PR |
 | [#106](https://github.com/threshi-art/infinity-enterprises-site/pull/106) | `studio` | Docs #105 proposed global agent operating charter | Head `be71ee3`; see PR |
-| [#121](https://github.com/threshi-art/infinity-enterprises-site/pull/121) | `studio` | Docs #111 repository-native SAVRONO activation board | Head `43b6c8f`; Manus corrections pushed |
-| [#126](https://github.com/threshi-art/infinity-enterprises-site/pull/126) | `studio` | Design #125 SAVRONO visual-direction concept reference | Head `7a5fb0a`; art-direction review at exact head (reference only, not production approval) |
+| [#121](https://github.com/threshi-art/infinity-enterprises-site/pull/121) | `studio` | Docs #111 repository-native SAVRONO activation board | Head `43b6c8f`; BLOCKED pending fix push—review 5390463428 at 43b6c8f has open privacy blocker (personal name in Hold rows must be changed to "Owner") |
+| [#126](https://github.com/threshi-art/infinity-enterprises-site/pull/126) | `studio` | Design #125 SAVRONO visual-direction concept reference | Head `7a5fb0a`; art-direction review at exact head (reference only, not production approval); blockers open at 7a5fb0a—review 5390814419 and comment 5950490041 flag personal name in README and PR body that must be removed; needs fix push and fresh exact-head sign-off |
 
 ## Current release blockers and decision gates
 
